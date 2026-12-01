@@ -1,0 +1,534 @@
+{
+"act_rate.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"construction.LT": {
+"last": "2026-07-01",
+"since": null
+},
+"construction_confidence.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"consumer_confidence.EA21": {
+"last": "2026-11-01",
+"since": null
+},
+"consumer_confidence.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"consumption_real.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"cpe_real_yy.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"cpe_yy.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"current_account_4q.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"defence.EA21": {
+"last": "2024-01-01",
+"since": null
+},
+"defence.EE": {
+"last": "2024-01-01",
+"since": null
+},
+"defence.LT": {
+"last": "2024-01-01",
+"since": null
+},
+"defence.LV": {
+"last": "2024-01-01",
+"since": null
+},
+"defence.PL": {
+"last": "2024-01-01",
+"since": null
+},
+"emp_rate.EA21": {
+"last": "2026-04-01",
+"since": null
+},
+"emp_rate.EE": {
+"last": "2026-04-01",
+"since": null
+},
+"emp_rate.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"emp_rate.LV": {
+"last": "2026-04-01",
+"since": null
+},
+"employment.EA21": {
+"last": "2026-07-01",
+"since": null
+},
+"employment.LT": {
+"last": "2026-07-01",
+"since": null
+},
+"esi.EA21": {
+"last": "2026-11-01",
+"since": null
+},
+"esi.EE": {
+"last": "2026-11-01",
+"since": null
+},
+"esi.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"esi.LV": {
+"last": "2026-11-01",
+"since": null
+},
+"exports_real.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_contrib_qq_gov.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_contrib_qq_hh.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_contrib_qq_inv.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_contrib_qq_nx.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_contrib_qq_stocks.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_contrib_qq_total.LT": {
+"last": "2026-07-01",
+"since": null
+},
+"gdp_contrib_yy_gov.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_contrib_yy_hh.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_contrib_yy_inv.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_contrib_yy_nx.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_contrib_yy_stocks.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_contrib_yy_total.LT": {
+"last": "2026-07-01",
+"since": null
+},
+"gdp_deflator.EA21": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_deflator.LT": {
+"last": "2026-07-01",
+"since": null
+},
+"gdp_inc_in_comp.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_inc_in_gos.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_inc_in_taxes.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_inc_ir_comp.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_inc_ir_gos.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_inc_ir_taxes.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_nom_yy.LT": {
+"last": "2026-07-01",
+"since": null
+},
+"gdp_nominal.LT": {
+"last": "2026-07-01",
+"since": null
+},
+"gdp_prod_pn_business.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_prod_pn_construction.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_prod_pn_industry.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_prod_pn_other.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_prod_pn_public.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_prod_pn_taxes.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_prod_pn_trade.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_prod_pr_business.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_prod_pr_construction.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_prod_pr_industry.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_prod_pr_other.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_prod_pr_public.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_prod_pr_resid.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_prod_pr_taxes.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_prod_pr_trade.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_real.EA21": {
+"last": "2026-07-01",
+"since": null
+},
+"gdp_real.EE": {
+"last": "2026-07-01",
+"since": null
+},
+"gdp_real.LT": {
+"last": "2026-07-01",
+"since": null
+},
+"gdp_real.LV": {
+"last": "2026-04-01",
+"since": null
+},
+"gdp_real_yy.LT": {
+"last": "2026-07-01",
+"since": null
+},
+"goods_services_4q.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gov_balance_4q.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"gov_balance_a.EA21": {
+"last": "2025-01-01",
+"since": null
+},
+"gov_balance_a.EE": {
+"last": "2025-01-01",
+"since": null
+},
+"gov_balance_a.LT": {
+"last": "2025-01-01",
+"since": null
+},
+"gov_balance_a.LV": {
+"last": "2025-01-01",
+"since": null
+},
+"gov_balance_a.PL": {
+"last": "2025-01-01",
+"since": null
+},
+"gov_debt_a.EA21": {
+"last": "2025-01-01",
+"since": null
+},
+"gov_debt_a.EE": {
+"last": "2025-01-01",
+"since": null
+},
+"gov_debt_a.LT": {
+"last": "2025-01-01",
+"since": null
+},
+"gov_debt_a.LV": {
+"last": "2025-01-01",
+"since": null
+},
+"gov_debt_a.PL": {
+"last": "2025-01-01",
+"since": null
+},
+"gov_debt_q.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"government_real.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"hicp.EA21": {
+"last": "2026-11-01",
+"since": null
+},
+"hicp.EE": {
+"last": "2026-11-01",
+"since": null
+},
+"hicp.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"hicp.LV": {
+"last": "2026-11-01",
+"since": null
+},
+"hicp_contrib_energy.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"hicp_contrib_food.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"hicp_contrib_goods.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"hicp_contrib_services.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"hicp_core.EA21": {
+"last": "2026-11-01",
+"since": null
+},
+"hicp_core.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"hicp_energy.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"hicp_food.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"hicp_goods.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"hicp_services.EA21": {
+"last": "2026-11-01",
+"since": null
+},
+"hicp_services.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"hicp_yy.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"imports_real.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"industrial_production.EA21": {
+"last": "2026-09-01",
+"since": null
+},
+"industrial_production.LT": {
+"last": "2026-09-01",
+"since": null
+},
+"industry_confidence.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"investment_real.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"jvr.EA21": {
+"last": "2026-07-01",
+"since": null
+},
+"jvr.EE": {
+"last": "2026-04-01",
+"since": null
+},
+"jvr.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"jvr.LV": {
+"last": "2026-04-01",
+"since": null
+},
+"lci.EA21": {
+"last": "2026-07-01",
+"since": null
+},
+"lci.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"productivity_yy.LT": {
+"last": "2026-07-01",
+"since": null
+},
+"real_wages.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"retail_confidence.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"retail_trade.EA21": {
+"last": "2026-09-01",
+"since": null
+},
+"retail_trade.LT": {
+"last": "2026-09-01",
+"since": null
+},
+"sector_construction.LT": {
+"last": "2026-09-01",
+"since": null
+},
+"sector_manufacturing.LT": {
+"last": "2026-10-01",
+"since": null
+},
+"sector_services.LT": {
+"last": "2026-09-01",
+"since": null
+},
+"sector_trade.LT": {
+"last": "2026-09-01",
+"since": null
+},
+"services_confidence.LT": {
+"last": "2026-11-01",
+"since": null
+},
+"unemp_rate.EA21": {
+"last": "2026-09-01",
+"since": null
+},
+"unemp_rate.EE": {
+"last": "2026-09-01",
+"since": null
+},
+"unemp_rate.LT": {
+"last": "2026-09-01",
+"since": null
+},
+"unemp_rate.LV": {
+"last": "2026-09-01",
+"since": null
+},
+"unemp_rate_q.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"unemployed_q.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"vacancies.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"vacancies_m.LT": {
+"last": "2026-10-01",
+"since": null
+},
+"vu_ratio.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"wages.LT": {
+"last": "2026-04-01",
+"since": null
+},
+"wages_m.LT": {
+"last": "2026-09-01",
+"since": null
+},
+"wages_m_private.LT": {
+"last": "2026-09-01",
+"since": null
+},
+"wages_m_public.LT": {
+"last": "2026-09-01",
+"since": null
+},
+"youth_unemp_rate.EA21": {
+"last": "2026-09-01",
+"since": null
+},
+"youth_unemp_rate.LT": {
+"last": "2026-09-01",
+"since": null
+}
+}

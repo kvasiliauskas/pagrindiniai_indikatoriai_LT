@@ -1,0 +1,182 @@
+source,code,name,area,group
+PR,B,Kasyba ir karjerų eksploatavimas,Pramonė,
+PR,B06,Žalios naftos ir gamtinių dujų gavyba,Pramonė,
+PR,B08,Kita kasyba ir karjerų eksploatavimas,Pramonė,
+PR,B_C,Kasyba ir karjerų eksploatavimas; apdirbamoji gamyba,Pramonė,
+PR,B_C_D,"Kasyba ir karjerų eksploatavimas, apdirbamoji gamyba, elektros, dujų, garo tiekimas ir oro kondicionavimas.",Pramonė,
+PR,B_C_NOT_C19,Kasyba ir karjerų eksplotavimas; apdirbamoji gamyba (be rafinuotų naftos produktų gamybos),Pramonė,
+PR,B_TO_E,Pramonė,Pramonė,
+PR,B_TO_E_NOT_C19,Pramonės produkcija išskyrus rafinuotus naftos produktus,Pramonė,
+PR,C,Apdirbamoji gamyba,Pramonė,
+PR,C10_C12,Maisto produktų ir tabako gamyba,Pramonė,"Maisto produktai, gėrimai ir tabakas"
+PR,C11,Gėrimų gamyba,Pramonė,"Maisto produktai, gėrimai ir tabakas"
+PR,C13,Tekstilės gaminių gamyba,Pramonė,Tekstilės gaminiai ir drabužių siuvimas
+PR,C14,Drabužių siuvimas (gamyba),Pramonė,Tekstilės gaminiai ir drabužių siuvimas
+PR,C15,Odos ir odos dirbinių gamyba,Pramonė,Tekstilės gaminiai ir drabužių siuvimas
+PR,C16,"Medienos bei medienos ir kamštienos gaminių, išskyrus baldus, gamyba; gaminių iš šiaudų ir pynimo medžiagų gamyba",Pramonė,Baldai ir medienos gaminiai
+PR,C17,Popieriaus ir popieriaus gaminių gamyba,Pramonė,Baldai ir medienos gaminiai
+PR,C18,Spausdinimas ir įrašytų laikmenų tiražavimas,Pramonė,Baldai ir medienos gaminiai
+PR,C19,Kokso ir rafinuotų naftos produktų gamyba,Pramonė,
+PR,C20,Chemikalų ir chemijos produktų gamyba,Pramonė,Cheminiai ir plastikiniai gaminiai
+PR,C21,Pagrindinių vaistų pramonės gaminių ir farmacinių preparatų gamyba,Pramonė,Cheminiai ir plastikiniai gaminiai
+PR,C22,Guminių ir plastikinių gaminių gamyba,Pramonė,Cheminiai ir plastikiniai gaminiai
+PR,C23,Kitų nemetalo mineralinių produktų gamyba,Pramonė,Cheminiai ir plastikiniai gaminiai
+PR,C24,Pagrindinių metalų gamyba,Pramonė,Metalai
+PR,C25,"Metalo gaminių, išskyrus mašinas ir įrenginius, gamyba",Pramonė,Metalai
+PR,C26,"Kompiuterinių, elektroninių ir optinių gaminių gamyba",Pramonė,Mašinos ir įrenginiai
+PR,C27,Elektros įrangos gamyba,Pramonė,Mašinos ir įrenginiai
+PR,C28,Niekur kitur nepriskirtų mašinų ir įrangos gamyba,Pramonė,Mašinos ir įrenginiai
+PR,C29,"Variklinių transporto priemonių, priekabų ir puspriekabių gamyba",Pramonė,Transporto priemonės
+PR,C30,Kitų transporto priemonių ir įrangos gamyba,Pramonė,Transporto priemonės
+PR,C31,Baldų gamyba,Pramonė,Baldai ir medienos gaminiai
+PR,C32,Kita gamyba,Pramonė,Kiti sektoriai
+PR,C33,Mašinų ir įrangos remontas ir įrengimas,Pramonė,Kiti sektoriai
+PR,C_NOT_C19,Apdirbamoji gamyba (be rafinuotų naftos produktų gamybos),Pramonė,
+PR,D,"Elektros, dujų, garo tiekimas ir oro kondicionavimas",Pramonė,
+PR,D35,"Elektros, dujų, garo tiekimas ir oro kondicionavimas",Pramonė,
+PR,E,"Vandens tiekimas, nuotekų valymas, atliekų tvarkymas ir regeneravimas",Pramonė,
+PR,E36,"Vandens surinkimas, valymas ir tiekimas",Pramonė,
+PS,H,Transportas ir saugojimas,Paslaugos,
+PS,H49,Sausumos transportas ir transportavimas vamzdynais,Paslaugos,Transportas ir saugojimas
+PS,H49_TO_H52,"Transportas, sandėliavimas",Paslaugos,
+PS,H50,Vandens transportas,Paslaugos,Transportas ir saugojimas
+PS,H51,Oro transportas,Paslaugos,Transportas ir saugojimas
+PS,H52,Sandėliavimas ir transportui būdingų paslaugų veikla,Paslaugos,Transportas ir saugojimas
+PS,H53,Pašto ir pasiuntinių (kurjerių) veikla,Paslaugos,Transportas ir saugojimas
+PS,HTNXK,Verslo ekonomikos paslaugos (išskyrus prekybą ir finansinę bei draudimo veiklą),Paslaugos,
+PS,I,Apgyvendinimo ir maitinimo paslaugų veikla,Paslaugos,Apgyvendinimo ir maitinimo paslaugos
+PS,I55,Apgyvendinimo veikla,Paslaugos,
+PS,J,Informacija ir ryšiai,Paslaugos,
+PS,J58,Leidybinė veikla,Paslaugos,Informacija ir ryšiai
+PS,J59,"Kino filmų, vaizdo filmų ir televizijos programų gamyba, garso įrašymo ir muzikos įrašų leidybos veikla",Paslaugos,Informacija ir ryšiai
+PS,J60,Programų rengimas ir transliavimas,Paslaugos,Informacija ir ryšiai
+PS,J61,Telekomunikacijos,Paslaugos,Informacija ir ryšiai
+PS,J62,"Kompiuterių programavimo, konsultacinė ir susijusi veikla",Paslaugos,Informacija ir ryšiai
+PS,J63,Informacinių paslaugų veikla,Paslaugos,Informacija ir ryšiai
+PS,L68,Nekilnojamojo turto operacijos,Paslaugos,Nekilnojamojo turto operacijos
+PS,M69,Teisinė ir apskaitos veikla,Paslaugos,"Profesinė, mokslinė ir techninė veikla"
+PS,M691,Teisinė veikla,Paslaugos,
+PS,M692,"Apskaitos, buhalterijos ir audito veikla; konsultacijos mokesčių klausimais",Paslaugos,
+PS,M69_M702,"Teisinė, apskaitos, konsultacinė valdymo veikla",Paslaugos,
+PS,M702,Konsultacinė valdymo veikla,Paslaugos,"Profesinė, mokslinė ir techninė veikla"
+PS,M71,Architektūros ir inžinerijos veikla; techninis tikrinimas ir analizė,Paslaugos,"Profesinė, mokslinė ir techninė veikla"
+PS,M73,Reklama ir rinkos tyrimas,Paslaugos,"Profesinė, mokslinė ir techninė veikla"
+PS,M74,"Kita profesinė, mokslinė ir techninė veikla",Paslaugos,"Profesinė, mokslinė ir techninė veikla"
+PS,M_STS,"Profesinė, mokslinė ir techninė veikla (išskyrus pagrindinių buveinių, mokslinių tyrimų ir taikomąją bei veterinarinę veiklas)",Paslaugos,
+PS,N,Administracinė ir aptarnavimo veikla,Paslaugos,
+PS,N77,Nuoma ir išperkamoji nuoma,Paslaugos,Administracinė ir aptarnavimo veikla
+PS,N78,Įdarbinimo veikla,Paslaugos,Administracinė ir aptarnavimo veikla
+PS,N79,"Kelionių agentūrų, ekskursijų organizatorių, išankstinio užsakymo paslaugų ir susijusi veikla",Paslaugos,Administracinė ir aptarnavimo veikla
+PS,N80,Apsaugos ir tyrimo veikla,Paslaugos,Administracinė ir aptarnavimo veikla
+PS,N81,Pastatų aptarnavimas ir kraštovaizdžio tvarkymas,Paslaugos,Administracinė ir aptarnavimo veikla
+PS,N812,Valymo veikla,Paslaugos,
+PS,N82,"Administracinė veikla, įstaigų ir kitų verslo įmonių aptarnavimo veikla",Paslaugos,Administracinė ir aptarnavimo veikla
+MP,47414253616264657678,"Informacijos ir ryšių technologijų įrangos, kultūros ir poilsio prekių, laikrodžių, juvelyrinių dirbinių bei kitų naujų prekių mažmeninė prekyba specializuotose parduotuvėse",Prekyba,
+MP,G,Didmeninė ir mažmeninė prekyba; variklinių transporto priemonių ir motociklų remontas,Prekyba,
+MP,G45,Variklinių transporto priemonių ir motociklų didmeninė ir mažmeninė prekyba bei remontas,Prekyba,
+MP,G4511,Automobilių ir lengvųjų variklinių transporto priemonių pardavimas,Prekyba,Variklinių transporto priemonių prekyba ir remontas
+MP,G4511_19_31_32_40,"Variklinių transporto priemonių ir motociklų pardavimas, jų atsarginių dalių ir pagalbinių reikmenų pardavimas",Prekyba,
+MP,G4519,Kitų variklinių transporto priemonių pardavimas,Prekyba,Variklinių transporto priemonių prekyba ir remontas
+MP,G4520,Variklinių transporto priemonių techninė priežiūra ir remontas,Prekyba,Variklinių transporto priemonių prekyba ir remontas
+MP,G4531,Variklinių transporto priemonių atsarginių dalių ir pagalbinių reikmenų didmeninė prekyba,Prekyba,Variklinių transporto priemonių prekyba ir remontas
+MP,G4532,Variklinių transporto priemonių atsarginių dalių ir pagalbinių reikmenų mažmeninė prekyba,Prekyba,Variklinių transporto priemonių prekyba ir remontas
+MP,G4540,"Motociklų ir jų atsarginių dalių bei pagalbinių reikmenų pardavimas, techninė priežiūra ir remontas",Prekyba,Variklinių transporto priemonių prekyba ir remontas
+MP,G47,"Mažmeninė prekyba, išskyrus variklinių transporto priemonių ir motociklų prekybą",Prekyba,
+MP,G4711,"Mažmeninė prekyba nespecializuotose parduotuvėse, kuriose vyrauja maistas, gėrimai ir tabakas",Prekyba,
+MP,G4711_G472,"Maisto, gėrimų ir tabako mažmeninė prekyba",Prekyba,Mažmeninė prekyba
+MP,G4719,Kita mažmeninė prekyba nespecializuotose parduotuvėse,Prekyba,
+MP,G4719_G474_TO_G479,Mažmeninė prekyba ne maisto prekėmis,Prekyba,Mažmeninė prekyba
+MP,G472,"Maisto, gėrimų ir tabako mažmeninė prekyba specializuotose parduotuvėse",Prekyba,
+MP,G4722,Mėsos ir mėsos produktų mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4724,"Duonos, bandelių, konditerijos gaminių ir cukraus saldumynų mažmeninė prekyba specializuotose parduotuvėse",Prekyba,
+MP,G4725,Gėrimų mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4726,Tabako gaminių mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4729,Kita maisto produktų mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4730,Automobilių degalų mažmeninė prekyba specializuotose parduotuvėse,Prekyba,Mažmeninė prekyba
+MP,G4741,"Kompiuterių, jų išorinės ir programinės įrangos mažmeninė prekyba specializuotose parduotuvėse",Prekyba,
+MP,G4742,Telekomunikacijų įrangos mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4743,Garso ir vaizdo įrangos mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4751,Tekstilės gaminių mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4752,"Metalo dirbinių, dažų ir stiklo mažmeninė prekyba specializuotose parduotuvėse",Prekyba,
+MP,G4753,"Kilimų, kilimėlių, sienų ir grindų dangų mažmeninė prekyba specializuotose parduotuvėse",Prekyba,
+MP,G4754,Elektrinių buitinių aparatų ir prietaisų mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4759,"Baldų, apšvietimo įrangos ir kitų namų ūkio prekių mažmeninė prekyba specializuotose parduotuvėse",Prekyba,
+MP,G4761,Knygų mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4762,Laikraščių ir raštinės reikmenų mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4763,Muzikos ir vaizdo įrašų mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4764,Sporto įrangos mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4765,Žaidimų ir žaislų mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4771,Drabužių mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4772,Avalynės ir odos gaminių mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4773,"Vaistinių, ruošiančių ir parduodančių vaistus, veikla",Prekyba,
+MP,G4773_TO_G4775,"Vaistinių, ruošiančių ir parduodančių vaistus, veikla; medicinos ir ortopedinių prekių, kosmetikos ir tualeto reikmenų mažmeninė prekyba specializuotose parduotuvėse",Prekyba,
+MP,G4774,Medicinos ir ortopedinių prekių mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4775,Kosmetikos ir tualeto reikmenų mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4776,"Gėlių, sodinukų, sėklų, trąšų, naminių gyvūnėlių ir jų ėdalo mažmeninė prekyba specializuotose parduotuvėse",Prekyba,
+MP,G4777,"Laikrodžių, papuošalų ir juvelyrinių dirbinių mažmeninė prekyba specializuotose parduotuvėse",Prekyba,
+MP,G4778,Kita naujų prekių mažmeninė prekyba specializuotose parduotuvėse,Prekyba,
+MP,G4779,Naudotų daiktų mažmeninė prekyba parduotuvėse,Prekyba,
+MP,G4781,"Maisto, gėrimų ir tabako gaminių mažmeninė prekyba kioskuose ir prekyvietėse",Prekyba,
+MP,G4782,"Tekstilės, drabužių ir avalynės mažmeninė prekyba kioskuose ir prekyvietėse",Prekyba,
+MP,G4789,Kitų prekių mažmeninė prekyba kioskuose ir prekyvietėse,Prekyba,
+MP,G4791,Užsakomasis pardavimas paštu arba internetu,Prekyba,
+MP,G4799,"Kita mažmeninė prekyba ne parduotuvėse, kioskuose ar prekyvietėse",Prekyba,
+MP,G47_COM,"Garso ir vaizdo įrangos, metalo dirbinių, baldų, apšvietimo įrangos mažmeninė prekyba specializuotose parduotuvėse",Prekyba,
+MP,G47_NOT_G473,"Mažmeninė prekyba, išskyrus variklinių transporto priemonių ir motociklų prekybą; automobilių degalų prekybą",Prekyba,
+MP,G47_TEX,"Tekstilės, drabužių ir avalynės mažmeninė prekyba specializuotose parduotuvėse",Prekyba,
+MP,I56,Maitinimo ir gėrimų teikimo veikla,Prekyba,
+MP,I5610,Restoranų ir pagaminto valgio teikimo veikla,Prekyba,
+MP,I562,Pagaminto valgio tiekimas renginiams ir kitų maitinimo paslaugų veikla,Prekyba,
+MP,I5630,Gėrimų pardavimo vartoti vietoje veikla,Prekyba,
+DP,G46,"Didmeninė prekyba, išskyrus prekybą variklinėmis transporto priemonėmis ir motociklais",Prekyba,
+DP,G461,Didmeninė prekyba už atlygį ar pagal sutartį,Prekyba,Didmeninė prekyba
+DP,G462,Žemės ūkio žaliavų ir gyvų gyvulių didmeninė prekyba,Prekyba,Didmeninė prekyba
+DP,G4621,"Grūdų, neperdirbto tabako, sėklų ir pašarų gyvuliams didmeninė prekyba",Prekyba,
+DP,G4622,Gėlių ir sodinukų didmeninė prekyba,Prekyba,
+DP,G4623,Gyvų gyvulių didmeninė prekyba,Prekyba,
+DP,G4624,Kailių ir odų didmeninė prekyba,Prekyba,
+DP,G463,"Maisto produktų, gėrimų, tabako ir jo gaminių didmeninė prekyba",Prekyba,Didmeninė prekyba
+DP,G4631,"Vaisių, uogų ir daržovių didmeninė prekyba",Prekyba,
+DP,G4632,Mėsos ir mėsos produktų didmeninė prekyba,Prekyba,
+DP,G4633,"Pieno produktų, kiaušinių bei valgomųjų aliejaus ir riebalų didmeninė prekyba",Prekyba,
+DP,G4634_G4635,Gėrimų ir tabako gaminių didmeninė prekyba,Prekyba,
+DP,G4636,"Cukraus, šokolado ir cukraus saldumynų didmeninė prekyba",Prekyba,
+DP,G4637,"Kavos, arbatos, kakavos ir prieskonių didmeninė prekyba",Prekyba,
+DP,G4638,"Kitų maisto produktų, įskaitant žuvis, vėžiagyvius ir moliuskus, didmeninė prekyba",Prekyba,
+DP,G4639,"Maisto produktų, gėrimų ir tabako nespecializuota didmeninė prekyba",Prekyba,
+DP,G464,Namų ūkio reikmenų didmeninė prekyba,Prekyba,Didmeninė prekyba
+DP,G4641,Tekstilės gaminių didmeninė prekyba,Prekyba,
+DP,G4642,Drabužių ir avalynės didmeninė prekyba,Prekyba,
+DP,G4643,Elektrinių buitinių aparatų arba prietaisų didmeninė prekyba,Prekyba,
+DP,G4644,Porceliano ir stiklo dirbinių bei valymo priemonių didmeninė prekyba,Prekyba,
+DP,G4645,Kvepalų ir kosmetikos priemonių didmeninė prekyba,Prekyba,
+DP,G4646,Farmacijos prekių didmeninė prekyba,Prekyba,
+DP,G4647,"Baldų, kilimų ir apšvietimo įrangos didmeninė prekyba",Prekyba,
+DP,G4648,"Laikrodžių, papuošalų ir juvelyrinių dirbinių didmeninė prekyba",Prekyba,
+DP,G4649,Kitų namų ūkio reikmenų didmeninė prekyba,Prekyba,
+DP,G465,Informacijos ir ryšių technologijų (IRT) įrangos didmeninė prekyba,Prekyba,Didmeninė prekyba
+DP,G4651,"Kompiuterių, jų išorinės ir programinės įrangos didmeninė prekyba",Prekyba,
+DP,G4652,Elektroninės ir telekomunikacinės įrangos ir jos dalių didmeninė prekyba,Prekyba,
+DP,G466,"Kitų mašinų, įrangos ir reikmenų didmeninė prekyba",Prekyba,Didmeninė prekyba
+DP,G4661,"Žemės ūkio mašinų, įrangos ir reikmenų didmeninė prekyba",Prekyba,
+DP,G4662,Staklių didmeninė prekyba,Prekyba,
+DP,G4663,"Kasybos, statybos ir statybos inžinerijos mašinų didmeninė prekyba",Prekyba,
+DP,G4664,Tekstilės pramonės mašinų bei siuvamųjų ir mezgimo mašinų didmeninė prekyba,Prekyba,
+DP,G4665,Įstaigos baldų didmeninė prekyba,Prekyba,
+DP,G4666,Kitų įstaigos mašinų ir įrangos didmeninė prekyba,Prekyba,
+DP,G4669,Kitų mašinų ir įrangos didmeninė prekyba,Prekyba,
+DP,G467,Kita specializuota didmeninė prekyba,Prekyba,Didmeninė prekyba
+DP,G4671,"Kietojo, skystojo ir dujinio kuro bei priedų didmeninė prekyba",Prekyba,
+DP,G4672,Metalų rūdų ir metalų didmeninė prekyba,Prekyba,
+DP,G4673,"Medienos, statybinių medžiagų ir sanitarinių įrenginių didmeninė prekyba",Prekyba,
+DP,G4674,"Metalinių dirbinių, vandentiekio ir šildymo įrangos bei reikmenų didmeninė prekyba",Prekyba,
+DP,G4675,Chemijos produktų didmeninė prekyba,Prekyba,
+DP,G4676,Kitų tarpinių produktų didmeninė prekyba,Prekyba,
+DP,G4677,Atliekų ir laužo didmeninė prekyba,Prekyba,
+DP,G469,Nespecializuota didmeninė prekyba,Prekyba,Didmeninė prekyba
+ST,1,Pastatai,Statyba,
+ST,11,"Gyvenamieji pastatai, iš viso",Statyba,Statyba šalyje
+ST,12,"Negyvenamieji pastatai, iš viso",Statyba,Statyba šalyje
+ST,2,Inžineriniai statiniai,Statyba,Statyba šalyje
+ST,F,Visi statiniai,Statyba,
+SU,UZS,Užsienyje atlikti statybos darbai,Statyba,Statyba užsienyje

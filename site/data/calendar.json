@@ -1,0 +1,131 @@
+{
+ "events": [
+  {
+   "date": "2026-12-01",
+   "title": "HICP flash estimate (euro area countries)",
+   "section": "inflation",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Unemployment (EU countries)",
+   "section": "labour",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Retail trade volume (EU countries)",
+   "section": "activity",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "GDP and components (EU countries)",
+   "section": "growth",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Services production (EU countries)",
+   "section": "activity",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Labour productivity (EU countries)",
+   "section": "growth",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Labour force survey (EU countries)",
+   "section": "labour",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Industrial production (EU countries)",
+   "section": "activity",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Job vacancies (EU countries)",
+   "section": "labour",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "HICP inflation (EU countries)",
+   "section": "inflation",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Labour cost index (EU countries)",
+   "section": "wages",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Construction output (EU countries)",
+   "section": "activity",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Job vacancies (EU countries)",
+   "section": "labour",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2027-01-06",
+   "title": "HICP flash estimate (euro area countries)",
+   "section": "inflation",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2027-01-07",
+   "title": "Unemployment (EU countries)",
+   "section": "labour",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2027-01-08",
+   "title": "Retail trade volume (EU countries)",
+   "section": "activity",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2027-01-11",
+   "title": "Services production (EU countries)",
+   "section": "activity",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2027-01-14",
+   "title": "Industrial production (EU countries)",
+   "section": "activity",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  }
+ ],
+ "errors": []
+}

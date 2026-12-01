@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Econvitals Lithuania</title>
+<meta name="description" content="A running read on the health of the Lithuanian economy: growth, activity, jobs, wages, inflation and the public finances, compared with Latvia, Estonia and the euro area, updated every morning.">
+<meta property="og:title" content="Econvitals Lithuania">
+<meta property="og:description" content="A running read on the health of the Lithuanian economy, in one page of charts.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f5fa8'/%3E%3Cpath d='M6 22l6-7 5 4 9-11' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem("evlt.theme");document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Literata:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="ev-page">
+  <header class="ev-head">
+    <h1>Econvitals Lithuania</h1>
+    <p class="ev-tag">A running read on the health of the Lithuanian economy: growth, activity, jobs, wages, inflation and the public finances, compared with Latvia, Estonia and the euro area. Built from Eurostat, ECB and Statistics Lithuania data and modelled on Jason Furman’s <a href="https://econvitals.org/" target="_blank" rel="noopener">Econvitals</a>.</p>
+    <p class="ev-updated">Data updated <span id="ev-updated">…</span>. Refreshed every morning.</p>
+  </header>
+  <div class="ev-bar">
+    <nav class="ev-nav" id="ev-nav" aria-label="Sections"></nav>
+    <div class="ev-tools"><div id="ev-range"></div><button type="button" class="ev-btn" id="ev-theme" aria-pressed="false">Dark mode</button></div>
+  </div>
+  <main id="ev-root"><p class="ev-loading">Loading data…</p></main>
+  <section id="about">
+    <h2>About and methods</h2>
+    <p><b>What it shows.</b> The indicators most often used to judge the Lithuanian economy: real GDP and what drove it from the spending, production and income sides; monthly activity by sector and business and consumer sentiment; unemployment, employment, vacancies and wages; HICP inflation and its components; the public finances and the external balance. Where the data allow it, Lithuania is shown next to Latvia, Estonia and the euro area.</p>
+    <p><b>Using the charts.</b> Each chart can switch between views (for example y/y, q/q or m/m, q/q annualised, index 2019 = 100, level, 3-month average), all charts follow the time range at the top, legend entries can be clicked to hide a series, and every chart can be shown as a table or downloaded as CSV. The views are computed from the published levels; for HICP the y/y view uses Eurostat’s own annual rates.</p>
+    <p><b>Sources.</b> Eurostat (national accounts, HICP, labour force, job vacancy and labour cost statistics, short-term business statistics, government finance, balance of payments, European Commission business and consumer surveys), Statistics Lithuania (average earnings, experimental monthly earnings and vacancies, and the monthly sector tables) and the ECB. Real volumes are chain-linked at 2020 prices. Euro area = EA21.</p>
+    <p><b>Calculated series.</b> Contributions to growth by spending are Eurostat’s own; the gap to GDP growth is folded into inventories. Contributions by industry and by income are computed from the national accounts: nominal ones add up exactly; real contributions by industry use each part’s nominal share a year earlier times its volume growth, leaving a small chain-linking residual; real income contributions deflate each component by the GDP deflator. The monthly sector index sums each branch’s 2021 value times its seasonally adjusted volume index (the method of the Reali_ekonomika workbook). Inflation contributions are approximate (item weight × annual rate). Real wages deflate earnings by the quarterly average HICP.</p>
+    <p><b>Calendar.</b> Upcoming releases come from Eurostat’s release calendar. Statistics Lithuania’s calendar cannot be read automatically, so its dates can be listed by hand in <code>scripts/calendar_lt.csv</code>.</p>
+    <p>No forecasts. Built from public data; modelled on <a href="https://econvitals.org/">Econvitals</a> by Jason Furman, not affiliated with it.</p>
+  </section>
+</div>
+<script src="assets/d3.min.js"></script>
+<script src="assets/charts.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
