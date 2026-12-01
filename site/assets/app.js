@@ -191,7 +191,7 @@
     get: (k, d) => { try { return localStorage.getItem(`evlt.${k}`) ?? d; } catch (e) { return d; } },
     set: (k, v) => { try { localStorage.setItem(`evlt.${k}`, v); } catch (e) { /* private mode */ } },
   };
-  const S = { cat: null, byId: new Map(), range: store.get("range", "10y"), charts: [], cardOf: new Map() };
+  const S = { cat: null, byId: new Map(), range: store.get("range", "10y"), charts: [], cardOf: new Map(), wins: [] };
   const parse = d3.utcParse("%Y-%m-%d");
   const el = (tag, attrs = {}, ...kids) => {
     const n = document.createElement(tag);
@@ -298,6 +298,44 @@
     if (!c.dims) return null;
     return el("div", { class: "ev-dims" }, c.dims.map((d) => segmented(d.options, st.sel[d.id], (v) => { st.sel[d.id] = v; onChange(); }, d.label)));
   }
+  // Two-handle period slider under a chart. st.win = [start, end] once the user drags it; null follows the range buttons.
+  const monthsBetween = (a, b) => (b.getUTCFullYear() - a.getUTCFullYear()) * 12 + b.getUTCMonth() - a.getUTCMonth();
+  function periodSlider(st, onChange) {
+    const lo = el("input", { type: "range", "aria-label": "Start of period" }), hi = el("input", { type: "range", "aria-label": "End of period" });
+    const fill = el("div", { class: "ev-fill" }), label = el("span", { class: "ev-win-label" });
+    const reset = el("button", { type: "button", class: "ev-link", onclick: () => { st.win = null; onChange(); } }, "Reset period");
+    const node = el("div", { class: "ev-win" }, el("div", { class: "ev-slider" }, el("div", { class: "ev-track" }), fill, lo, hi),
+      el("div", { class: "ev-win-row" }, label, reset));
+    let x0 = null, step = 3;
+    const toDate = (k) => new Date(Date.UTC(x0.getUTCFullYear(), x0.getUTCMonth() + k * step, 1));
+    const onInput = (e) => {
+      let a = +lo.value, b = +hi.value;
+      if (a > b) { if (e.target === lo) a = b; else b = a; lo.value = a; hi.value = b; }
+      st.win = [toDate(a), toDate(b)];
+      onChange();
+    };
+    lo.addEventListener("input", onInput); hi.addEventListener("input", onInput);
+    node.update = (min, max, from, to, freq) => {
+      if (!min || !max || !from || !to) { node.hidden = true; return; }
+      node.hidden = false;
+      step = freq === "M" ? 1 : freq === "A" ? 12 : 3; x0 = min;
+      const n = Math.max(1, Math.round(monthsBetween(min, max) / step));
+      const idx = (d) => Math.max(0, Math.min(n, Math.round(monthsBetween(min, d) / step)));
+      [lo, hi].forEach((i) => { i.min = 0; i.max = n; i.step = 1; });
+      lo.value = idx(from); hi.value = idx(to);
+      lo.style.zIndex = +lo.value >= n ? 3 : 1;   // so the start handle can still be dragged when both sit at the right end
+      fill.style.left = `${(lo.value / n) * 100}%`; fill.style.right = `${100 - (hi.value / n) * 100}%`;
+      label.textContent = `${C.fmtDate(from, freq)} – ${C.fmtDate(to, freq)}`;
+      reset.hidden = !st.win;
+    };
+    S.wins.push(st);
+    return node;
+  }
+  const inWin = (data, win) => data.filter((d) => d[0] >= win[0] && d[0] <= win[1]);
+  const span = (arrs) => {
+    const all = arrs.flat();
+    return all.length ? [d3.min(all, (d) => d[0]), d3.max(all, (d) => d[0])] : [null, null];
+  };
   const initSel = (c) => Object.fromEntries((c.dims || []).map((d) => [d.id, d.def ?? d.options[0][0]]));
   const allSel = (c) => (c.dims || []).reduce((acc, d) => acc.flatMap((a) => d.options.map(([v]) => ({ ...a, [d.id]: v }))), [{}]);
   const freqTag = (ids) => {
@@ -341,6 +379,7 @@
   }
 
   function linesCard(c) {
+    let slider;
     const st0 = { sel: initSel(c) };
     let series = seriesOf(c, st0.sel);
     if (!series.length) return null;
@@ -353,12 +392,15 @@
       el("div", { class: "ev-card-head" }, el("h3", {}, c.title, " ", freqTag(series.map((s) => s.id))),
         common.length > 1 ? segmented(common.map((v) => [v, viewShort(v, freq)]), st.view, (v) => { st.view = v; draw(); }, "Transformation") : null),
       dimControls(c, st, () => { series = seriesOf(c, st.sel); ms = series.map((s) => meta(s.id)); st.hidden.clear(); draw(); }),
-      sub, legend, chart, ft);
+      sub, legend, chart, slider = periodSlider(st, () => draw()), ft);
     const shown = () => {
       const vis = series.filter((s) => !st.hidden.has(s.id)).map((s) => ({ s, m: meta(s.id), d: transform(meta(s.id), st.view) }));
       const end = d3.max(vis, (v) => (v.d.length ? v.d[v.d.length - 1][0] : null));  // one window for all series
-      return vis.map(({ s, m, d }) => ({ label: s.label, color: color(s.slot), unit: viewUnit(m, st.view), suffix: suffixOf(viewUnit(m, st.view)),
-        data: cut(d, rangeYears(c.maxYears), end), bars: c.bars && series.length === 1, width: s.slot === 1 || s.slot === "headline" ? 2.4 : 1.7 }));
+      const out = vis.map(({ s, m, d }) => ({ label: s.label, color: color(s.slot), unit: viewUnit(m, st.view), suffix: suffixOf(viewUnit(m, st.view)),
+        data: st.win ? inWin(d, st.win) : cut(d, rangeYears(c.maxYears), end), bars: c.bars && series.length === 1, width: s.slot === 1 || s.slot === "headline" ? 2.4 : 1.7 }));
+      const [min, max] = span(vis.map((v) => v.d)), [from, to] = span(out.map((o) => o.data));
+      slider.update(min, max, from, to, ms[0].freq);
+      return out;
     };
     const draw = () => {
       sub.textContent = c.subtitles?.[st.view] || c.subtitle || viewLabel(ms[0], st.view);
@@ -383,11 +425,12 @@
     if (!meta(cur().total.id)) return null;
     const variants = c.build ? allSel(c).map(c.build) : c.variants;
     const ftag = freqTag([cur().total.id]);
+    const slider = periodSlider(st, () => draw());
     const sub = el("p", { class: "ev-sub" }), legend = el("div", { class: "ev-legend" }), chart = el("div", { class: "ev-chart" }), ft = el("div", { class: "ev-foot" });
     const card = el("article", { class: c.wide ? "ev-card ev-wide" : "ev-card", id: `card-${slug(c.title)}` },
       el("div", { class: "ev-card-head" }, el("h3", {}, c.title, " ", ftag),
         !c.build && c.variants.length > 1 ? segmented(c.variants.map((v, i) => [String(i), v.label]), "0", (i) => { st.vi = +i; draw(); }, "Breakdown") : null),
-      dimControls(c, st, () => draw()), sub, legend, chart, ft);
+      dimControls(c, st, () => draw()), sub, legend, chart, slider, ft);
     const draw = () => {
       const v = cur();
       const freq = meta(v.total.id).freq;
@@ -396,8 +439,13 @@
       legend.replaceChildren(...v.bars.filter((b) => meta(b.id)).map((b) => el("span", { class: "ev-leg" }, el("span", { class: "ev-sw", style: `background:${color(b.slot)}` }), b.label)),
         el("span", { class: "ev-leg" }, el("span", { class: v.total.asLine ? "ev-sw ev-sw-line" : "ev-sw ev-sw-dot", style: `background:${C.css("--fg")}` }), v.total.label));
       const yrs = rangeYears(v.maxYears ?? c.maxYears);
-      const bars = v.bars.filter((b) => meta(b.id)).map((b) => ({ label: b.label, color: color(b.slot), unit: "pp", data: cut(transform(meta(b.id), "level"), yrs) }));
-      const total = { label: v.total.label, asLine: v.total.asLine, unit: "%", data: cut(transform(meta(v.total.id), "level"), yrs) };
+      const full = v.bars.filter((b) => meta(b.id)).map((b) => ({ b, d: transform(meta(b.id), "level") }));
+      const tfull = transform(meta(v.total.id), "level");
+      const fend = d3.max(full, (x) => (x.d.length ? x.d[x.d.length - 1][0] : null));
+      const win = (d) => (st.win ? inWin(d, st.win) : cut(d, yrs, fend));
+      const bars = full.map(({ b, d }) => ({ label: b.label, color: color(b.slot), unit: "pp", data: win(d) }));
+      const total = { label: v.total.label, asLine: v.total.asLine, unit: "%", data: win(tfull) };
+      { const [min, max] = span(full.map((x) => x.d)), [from, to] = span(bars.map((b) => b.data)); slider.update(min, max, from, to, freq); }
       const lastBar = d3.max(bars.flatMap((b) => b.data.map((d) => +d[0])));
       total.data = total.data.filter((d) => +d[0] <= lastBar);
       if (st.table) table(chart, [total, ...bars], freq);
@@ -533,7 +581,7 @@
     nav.replaceChildren(...[["overview", "Overview"], ...SECTIONS.map((s) => [s.id, s.nav]), ["calendar", "Calendar"], ["about", "About"]]
       .map(([id, t]) => el("a", { href: `#${id}`, "data-sec": id, onclick: (e) => { e.preventDefault(); goTo(id); } }, t)));
     const rng = document.getElementById("ev-range");
-    rng.replaceChildren(segmented(RANGES.map(([id, t]) => [id, t]), S.range, (id) => { S.range = id; store.set("range", id); redrawAll(); }, "Time range"));
+    rng.replaceChildren(segmented(RANGES.map(([id, t]) => [id, t]), S.range, (id) => { S.range = id; store.set("range", id); S.wins.forEach((w) => { w.win = null; }); redrawAll(); }, "Time range"));
     const btn = document.getElementById("ev-theme");
     const setTheme = (t) => {
       document.documentElement.dataset.theme = t;
