@@ -78,7 +78,7 @@ window.EVCharts = (function () {
     (opts.refs || []).forEach((r) => { lo = Math.min(lo, r); hi = Math.max(hi, r); });
     if (series.some((s) => s.bars) || opts.zero) { lo = Math.min(lo, 0); hi = Math.max(hi, 0); }
     const pad = (hi - lo) * 0.08 || 1;
-    const y = d3.scaleLinear().domain([lo - pad, hi + pad]).nice(5);
+    const y = d3.scaleLinear().domain([lo >= 0 ? Math.max(0, lo - pad) : lo - pad, hi + pad]).nice(5);
     const { ticks, f } = yAxis(svg, y, opts.unit, W, m);
     y.range([H - m.b, m.t]);
     const x0 = d3.min(all, (d) => d[0]), x1 = d3.max(all, (d) => d[0]);
@@ -150,7 +150,7 @@ window.EVCharts = (function () {
     const y = d3.scaleLinear().domain([lo - pad, hi + pad]).nice(5);
     const { ticks, f } = yAxis(svg, y, "pp", W, m);
     y.range([H - m.b, m.t]);
-    const stepDays = opts.freq === "M" ? 31 : 92;
+    const stepDays = opts.freq === "M" ? 31 : opts.freq === "A" ? 365 : 92;
     const x0 = new Date(dates[0]), x1 = new Date(dates[dates.length - 1]);
     const half = stepDays * 864e5 * 0.5;
     const x = d3.scaleUtc().domain([new Date(+x0 - half), new Date(+x1 + half)]).range([m.l, W - m.r]);

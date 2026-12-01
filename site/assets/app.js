@@ -13,6 +13,9 @@
     { id: "esi.LT", view: "level", label: "Economic sentiment" },
     { id: "gov_debt_q.LT", view: "level", label: "Government debt" },
   ];
+  const PER = { q: "q/q", y: "y/y", a: "calendar year", c: "since 2019 Q4" };
+  const PER_OPTS = (keys) => keys.map((k) => [k, { q: "q/q", y: "y/y", a: "Annual", c: "Since 2019 Q4" }[k]]);
+  const perYears = (p) => (p === "a" ? 16 : p === "c" ? 20 : 6);
   const contribVariant = (tag, label) => ({
     label, subtitle: `Contributions to real GDP growth, ${label}, percentage points; dots are GDP growth`,
     bars: [["hh", "Households", 1], ["gov", "Government", 2], ["inv", "Fixed investment", 3], ["nx", "Net exports", 4],
@@ -23,25 +26,60 @@
     ["business", "ICT, finance, real estate, business services", 4], ["public", "Public services", 5], ["other", "Agriculture and other", 6],
     ["taxes", "Net taxes on products", "other"]];
   const INC = [["comp", "Compensation of employees", 1], ["gos", "Operating surplus and mixed income", 3], ["taxes", "Net taxes on production and imports", "other"]];
-  const supplyVariant = (kind, real) => {
+  const supplyVariant = (kind, real, p) => {
     const pre = (kind === "prod" ? (real ? "pr" : "pn") : (real ? "ir" : "in"));
-    const parts = (kind === "prod" ? PROD : INC).map(([k, l, s]) => ({ id: `gdp_${kind}_${pre}_${k}.LT`, label: l, slot: s }));
-    if (kind === "prod" && real) parts.push({ id: "gdp_prod_pr_resid.LT", label: "Chain-linking residual", slot: "resid" });
+    const parts = (kind === "prod" ? PROD : INC).map(([k, l, s]) => ({ id: `gdp_${kind}_${pre}_${k}_${p}.LT`, label: l, slot: s }));
+    if (kind === "prod" && real) parts.push({ id: `gdp_prod_pr_resid_${p}.LT`, label: "Chain-linking residual", slot: "resid" });
     return {
-      label: `${kind === "prod" ? "Industries" : "Incomes"}, ${real ? "real" : "nominal"}`,
-      subtitle: `Contributions to ${real ? "real" : "nominal"} GDP growth, y/y, percentage points; dots are GDP growth` +
+      subtitle: `Contributions to ${real ? "real" : "nominal"} GDP growth, ${PER[p]}, percentage points; dots are GDP growth` +
         (kind === "inc" && real ? ". Income components deflated by the GDP deflator" : ""),
-      bars: parts, total: { id: real ? "gdp_real_yy.LT" : "gdp_nom_yy.LT", label: `${real ? "Real" : "Nominal"} GDP, y/y` },
+      bars: parts, total: { id: `gdp_${real ? "real" : "nom"}_growth_${p}.LT`, label: `${real ? "Real" : "Nominal"} GDP, ${PER[p]}` },
+      maxYears: perYears(p),
     };
   };
+  const SECT = [["T", "Whole economy", 1], ["O", "Open sector (A+C)", 2], ["K", "Closed sector", 3]];
+  const SECT_NAME = { T: "whole economy", O: "open sector (agriculture and manufacturing)", K: "closed sector (rest of the economy)" };
+  const MEASURE = [["pers", "Per person"], ["hours", "Per hour"]];
+  const deflVariant = ({ p, m }) => ({
+    subtitle: m === "add"
+      ? `Contributions to GDP deflator growth, ${PER[p]}, additive (unit labour costs + unit profits + unit taxes), pp; dots are the deflator`
+      : `Contributions to GDP deflator growth, ${PER[p]}, multiplicative (ULC x markup x net indirect taxes), pp; dots are the deflator`,
+    bars: (m === "add"
+      ? [["add_ulc", "Unit labour costs", 1], ["add_up", "Unit profits", 3], ["add_uts", "Unit taxes", "other"], ["add_resid", "Statistical discrepancy", "resid"]]
+      : [["mult_ulc", "Unit labour costs", 1], ["mult_markup", "Markup", 3], ["mult_tax", "Net indirect taxes", "other"]])
+      .map(([k, l, s]) => ({ id: `defl_${k}_${p}.LT`, label: l, slot: s })),
+    total: { id: `defl_total_${p}.LT`, label: `GDP deflator, ${PER[p]}` }, maxYears: perYears(p),
+  });
+  const cdefVariant = ({ p, m }) => ({
+    subtitle: (m === "bol" ? "Bank of Lithuania method, equation (4)" : "Haskel-style method, with a TFP proxy") +
+      `: contributions to household consumption deflator growth, ${PER[p]}, pp; dots are the deflator`,
+    bars: (m === "bol"
+      ? [["bol_labour", "Unit labour", 1], ["bol_surplus", "Unit surplus", 3], ["bol_taxes", "Unit net taxes", "other"], ["bol_trade", "Import and export prices", 2], ["bol_other", "Other prices and weights", "resid"]]
+      : [["hask_labour", "Labour price", 1], ["hask_capital", "Capital price", 3], ["hask_productivity", "Productivity (minus)", 4], ["hask_taxes", "Unit net taxes", "other"],
+        ["hask_trade", "Terms of trade", 2], ["hask_other", "Other relative prices and residuals", "resid"]])
+      .map(([k, l, s]) => ({ id: `cdef_${k}_${p}.LT`, label: l, slot: s })),
+    total: { id: `cdef_total_${p}.LT`, label: `Consumption deflator, ${PER[p]}` }, maxYears: perYears(p),
+  });
+  const ulcVariant = ({ s, m, p }) => ({
+    subtitle: `Unit labour costs, ${SECT_NAME[s]}, ${PER[p]}: ` + (m === "share"
+      ? "labour share and value-added price contributions, pp; dots are ULC growth"
+      : `compensation ${m === "pers" ? "per employee" : "per hour"} and productivity ${m === "pers" ? "per person" : "per hour"} (minus), pp; dots are ULC growth`),
+    bars: (m === "share" ? [["share_ls", "Labour share", 3], ["share_price", "Value-added prices", 4]]
+      : [[`${m}_wages`, m === "pers" ? "Compensation per employee" : "Compensation per hour", 1], [`${m}_prod`, "Productivity (minus)", 2]])
+      .map(([k, l, sl]) => ({ id: `ulcd_${s}_${k}_${p}.LT`, label: l, slot: sl })),
+    total: { id: `ulcd_${s}_${m === "share" ? "share" : m}_total_${p}.LT`, label: `Unit labour costs, ${PER[p]}` }, maxYears: perYears(p),
+  });
 
   const SECTIONS = [
     { id: "growth", nav: "Growth", heading: "Economic growth", intro: "Output, what drove it from the spending, production and income sides, and productivity.",
       cards: [
         { type: "lines", title: "Real GDP", concept: "gdp_real", view: "yoy" },
-        { type: "contrib", title: "What drove GDP growth: spending", variants: [contribVariant("yy", "y/y"), contribVariant("qq", "q/q")], maxYears: 6 },
-        { type: "contrib", title: "What drove GDP growth: industries and incomes", maxYears: 6,
-          variants: [supplyVariant("prod", true), supplyVariant("prod", false), supplyVariant("inc", true), supplyVariant("inc", false)] },
+        { type: "contrib", title: "What drove GDP growth: spending", dims: [{ id: "p", label: "Period", options: PER_OPTS(["q", "y", "a"]), def: "y" }],
+          build: ({ p }) => ({ ...contribVariant({ q: "qq", y: "yy", a: "a" }[p], PER[p]), maxYears: perYears(p) }) },
+        { type: "contrib", title: "What drove GDP growth: industries and incomes", dims: [
+          { id: "b", label: "Breakdown", options: [["pr", "Industries, real"], ["pn", "Industries, nominal"], ["ir", "Incomes, real"], ["in", "Incomes, nominal"]], def: "pr" },
+          { id: "p", label: "Period", options: PER_OPTS(["q", "y", "a"]), def: "y" }],
+          build: ({ b, p }) => supplyVariant(b[0] === "p" ? "prod" : "inc", b[1] === "r", p) },
         { type: "lines", title: "GDP components, real", view: "yoy", series: [
           { id: "consumption_real.LT", label: "Household consumption" }, { id: "government_real.LT", label: "Government consumption" },
           { id: "investment_real.LT", label: "Fixed investment" }, { id: "exports_real.LT", label: "Exports" }, { id: "imports_real.LT", label: "Imports" }] },
@@ -100,6 +138,37 @@
         { type: "lines", title: "Services inflation", concept: "hicp_services", view: "yoy" },
         { type: "lines", title: "GDP deflator", concept: "gdp_deflator", view: "yoy" },
       ] },
+    { id: "costs", nav: "Costs and prices", heading: "Productivity, costs and prices",
+      intro: "What drives the GDP and consumption deflators, unit labour costs and profits, and productivity in the open and closed sectors.",
+      cards: [
+        { type: "contrib", wide: true, title: "GDP deflator decomposition", dims: [
+          { id: "m", label: "Method", options: [["add", "Additive"], ["mult", "Multiplicative"]], def: "add" },
+          { id: "p", label: "Period", options: PER_OPTS(["q", "y", "a"]), def: "y" }], build: deflVariant },
+        { type: "lines", wide: true, title: "Unit labour costs and unit profits", view: "level", series: [
+          { id: "unit_ulc.LT", label: "Unit labour costs" }, { id: "unit_up.LT", label: "Unit profits" }, { id: "unit_uts.LT", label: "Unit taxes" },
+          { id: "unit_p.LT", label: "GDP deflator", headline: true }],
+          subtitles: { level: "EUR per EUR 100 of real GDP (2020 prices); unit items add up to the GDP deflator" } },
+        { type: "lines", title: "Markup", view: "index:2019", series: [{ id: "unit_markup.LT", label: "Value-added deflator / unit labour costs" }] },
+        { type: "lines", title: "Labour share by sector", view: "level", series: SECT.map(([s, l]) => ({ id: `ls_${s}.LT`, label: l })) },
+        { type: "contrib", wide: true, title: "Household consumption deflator decomposition", dims: [
+          { id: "m", label: "Method", options: [["bol", "Bank of Lithuania"], ["hask", "Haskel"]], def: "bol" },
+          { id: "p", label: "Period", options: PER_OPTS(["q", "y", "a", "c"]), def: "y" }], build: cdefVariant },
+        { type: "lines", title: "Consumption deflator and HICP", view: "yoy", series: [
+          { id: "cons_deflator.LT", label: "Household consumption deflator" }, { id: "hicp.LT", label: "HICP" }] },
+        { type: "lines", wide: true, title: "Labour productivity by sector", view: "level",
+          dims: [{ id: "m", label: "Measure", options: [["pers", "Per person employed"], ["hours", "Per hour worked"]], def: "pers" }],
+          build: ({ m }) => SECT.map(([s, l]) => ({ id: `prod_${m}_${s}.LT`, label: l })) },
+        { type: "contrib", wide: true, title: "Unit labour cost decomposition", dims: [
+          { id: "s", label: "Sector", options: SECT.map(([s, l]) => [s, l]), def: "T" },
+          { id: "m", label: "Method", options: [["pers", "Per person"], ["hours", "Per hour"], ["share", "Labour share and prices"]], def: "pers" },
+          { id: "p", label: "Period", options: PER_OPTS(["q", "y", "a"]), def: "y" }], build: ulcVariant },
+        { type: "lines", title: "Unit labour costs by sector", view: "index:2019",
+          dims: [{ id: "m", label: "Measure", options: MEASURE, def: "pers" }],
+          build: ({ m }) => SECT.map(([s, l]) => ({ id: `ulc_${m}_${s}.LT`, label: l })) },
+        { type: "lines", title: "Compensation by sector", view: "yoy",
+          dims: [{ id: "m", label: "Measure", options: [["pers", "Per employee"], ["hours", "Per hour"]], def: "pers" }],
+          build: ({ m }) => SECT.map(([s, l]) => ({ id: `comp_${m}_${s}.LT`, label: l })) },
+      ] },
     { id: "fiscal", nav: "Public finances", heading: "Public finances", intro: "General government balance and debt, and defence spending across the region.",
       cards: [
         { type: "lines", title: "Budget balance, last four quarters", series: [{ id: "gov_balance_4q.LT", label: "Lithuania" }], bars: true },
@@ -138,13 +207,14 @@
   const meta = (id) => S.byId.get(id);
   const lagOf = (freq) => (freq === "M" ? 12 : freq === "Q" ? 4 : 1);
   const viewShort = (v, freq) => ({ level: "Level", yoy: "y/y", pop: freq === "M" ? "m/m" : freq === "Q" ? "q/q" : "y/y",
-    pop_ann: "q/q ann.", "index:2019": "2019=100", "ma:3": "3m avg", yoy_diff: "Change y/y" }[v] || v);
-  const viewUnit = (s, v) => (["yoy", "pop", "pop_ann"].includes(v) ? "%" : v === "index:2019" ? "index"
+    pop_ann: "q/q ann.", "index:2019": "2019=100", "ma:3": "3m avg", "ma:4": "4q avg", yoy4: "y/y, 4q avg", yoy_diff: "Change y/y" }[v] || v);
+  const viewUnit = (s, v) => (["yoy", "pop", "pop_ann", "yoy4"].includes(v) ? "%" : v === "index:2019" ? "index"
     : v === "yoy_diff" ? (s.unit.includes("%") ? "pp" : s.unit) : s.unit);
   const viewLabel = (s, v) => ({
     yoy: "% change on a year earlier", pop: `% change on the previous ${s.freq === "M" ? "month" : "quarter"}`,
     pop_ann: "% change on the previous quarter, annualised", "index:2019": "Index, average 2019 = 100",
-    "ma:3": `${s.unit}, 3-month moving average`, yoy_diff: `Change on a year earlier, ${s.unit.includes("%") ? "percentage points" : s.unit}`,
+    "ma:3": `${s.unit}, 3-month moving average`, "ma:4": `${s.unit}, 4-quarter moving average`,
+    yoy4: "% change of the 4-quarter average on a year earlier", yoy_diff: `Change on a year earlier, ${s.unit.includes("%") ? "percentage points" : s.unit}`,
     level: s.unit,
   }[v]);
   const suffixOf = (u) => (u === "%" || u.startsWith("% ") ? "%" : u === "pp" ? " pp" : "");
@@ -175,6 +245,13 @@
         const p = byKey.get(shift(iso, step));
         if (p === undefined) return;
         out.push([t, view === "pop" ? (v / p - 1) * 100 : ((v / p) ** (12 / step) - 1) * 100]);
+      } else if (view === "ma:4" || view === "yoy4") {
+        const w = [0, 3, 6, 9].map((k) => (k ? byKey.get(shift(iso, k)) : v));
+        if (w.some((x) => x === undefined)) return;
+        if (view === "ma:4") { out.push([t, d3.mean(w)]); return; }
+        const w0 = [12, 15, 18, 21].map((k) => byKey.get(shift(iso, k)));
+        if (w0.some((x) => x === undefined)) return;
+        out.push([t, (d3.sum(w) / d3.sum(w0) - 1) * 100]);
       } else if (view === "ma:3") {
         const a = byKey.get(shift(iso, 1)), b = byKey.get(shift(iso, 2));
         if (a === undefined || b === undefined) return;
@@ -195,7 +272,8 @@
   };
 
   // ── cards ─────────────────────────────────────────────────────────────────────────────────────────
-  function seriesOf(c) {
+  function seriesOf(c, sel) {
+    if (c.build) { let k = 0; return c.build(sel).filter((s) => meta(s.id)).map((s) => ({ ...s, slot: s.headline ? "headline" : ++k })); }
     if (c.concept) {
       return S.cat.series.filter((s) => s.concept === c.concept)
         .sort((a, b) => (GEO_SLOT[a.geo] ?? 9) - (GEO_SLOT[b.geo] ?? 9))
@@ -216,6 +294,12 @@
         },
       }, text)));
   }
+  function dimControls(c, st, onChange) {
+    if (!c.dims) return null;
+    return el("div", { class: "ev-dims" }, c.dims.map((d) => segmented(d.options, st.sel[d.id], (v) => { st.sel[d.id] = v; onChange(); }, d.label)));
+  }
+  const initSel = (c) => Object.fromEntries((c.dims || []).map((d) => [d.id, d.def ?? d.options[0][0]]));
+  const allSel = (c) => (c.dims || []).reduce((acc, d) => acc.flatMap((a) => d.options.map(([v]) => ({ ...a, [d.id]: v }))), [{}]);
   const freqTag = (ids) => {
     const f = Array.from(new Set(ids.map((i) => meta(i)?.freq).filter(Boolean)));
     return el("span", { class: "ev-freq", title: "Frequency of the data" }, f.map((x) => ({ M: "Monthly", Q: "Quarterly", A: "Annual" }[x])).join(" / "));
@@ -257,16 +341,18 @@
   }
 
   function linesCard(c) {
-    const series = seriesOf(c);
+    const st0 = { sel: initSel(c) };
+    let series = seriesOf(c, st0.sel);
     if (!series.length) return null;
-    const ms = series.map((s) => meta(s.id));
+    let ms = series.map((s) => meta(s.id));
     const common = ms.map((m) => m.views).reduce((a, b) => a.filter((v) => b.includes(v)));
-    const st = { view: c.view && common.includes(c.view) ? c.view : common.includes(ms[0].default_view) ? ms[0].default_view : common[0], hidden: new Set(), table: false };
+    const st = { sel: st0.sel, view: c.view && common.includes(c.view) ? c.view : common.includes(ms[0].default_view) ? ms[0].default_view : common[0], hidden: new Set(), table: false };
     const freq = ms[0].freq;
     const sub = el("p", { class: "ev-sub" }), legend = el("div", { class: "ev-legend" }), chart = el("div", { class: "ev-chart" }), ft = el("div", { class: "ev-foot" });
     const card = el("article", { class: c.wide ? "ev-card ev-wide" : "ev-card", id: `card-${slug(c.title)}` },
       el("div", { class: "ev-card-head" }, el("h3", {}, c.title, " ", freqTag(series.map((s) => s.id))),
         common.length > 1 ? segmented(common.map((v) => [v, viewShort(v, freq)]), st.view, (v) => { st.view = v; draw(); }, "Transformation") : null),
+      dimControls(c, st, () => { series = seriesOf(c, st.sel); ms = series.map((s) => meta(s.id)); st.hidden.clear(); draw(); }),
       sub, legend, chart, ft);
     const shown = () => {
       const vis = series.filter((s) => !st.hidden.has(s.id)).map((s) => ({ s, m: meta(s.id), d: transform(meta(s.id), st.view) }));
@@ -275,7 +361,7 @@
         data: cut(d, rangeYears(c.maxYears), end), bars: c.bars && series.length === 1, width: s.slot === 1 || s.slot === "headline" ? 2.4 : 1.7 }));
     };
     const draw = () => {
-      sub.textContent = c.subtitle || viewLabel(ms[0], st.view);
+      sub.textContent = c.subtitles?.[st.view] || c.subtitle || viewLabel(ms[0], st.view);
       legend.replaceChildren(...(series.length > 1 ? series.map((s) => el("button", {
         type: "button", "aria-pressed": String(!st.hidden.has(s.id)), title: "Show or hide",
         onclick: () => { st.hidden.has(s.id) ? st.hidden.delete(s.id) : st.hidden.add(s.id); draw(); },
@@ -287,26 +373,29 @@
       foot(ft, series.map((s) => s.id), st, draw, () => downloadCsv(`${c.title}_${st.view}`, data, freq));
     };
     S.charts.push(draw);
-    series.forEach((s) => S.cardOf.has(s.id) || S.cardOf.set(s.id, card.id));
+    (c.build ? allSel(c).flatMap((x) => seriesOf(c, x)) : series).forEach((s) => S.cardOf.has(s.id) || S.cardOf.set(s.id, card.id));
     return card;
   }
 
   function contribCard(c) {
-    const st = { vi: 0, table: false };
-    const cur = () => c.variants[st.vi];
+    const st = { vi: 0, table: false, sel: initSel(c) };
+    const cur = () => (c.build ? c.build(st.sel) : c.variants[st.vi]);
     if (!meta(cur().total.id)) return null;
+    const variants = c.build ? allSel(c).map(c.build) : c.variants;
+    const ftag = freqTag([cur().total.id]);
     const sub = el("p", { class: "ev-sub" }), legend = el("div", { class: "ev-legend" }), chart = el("div", { class: "ev-chart" }), ft = el("div", { class: "ev-foot" });
     const card = el("article", { class: c.wide ? "ev-card ev-wide" : "ev-card", id: `card-${slug(c.title)}` },
-      el("div", { class: "ev-card-head" }, el("h3", {}, c.title, " ", freqTag([cur().total.id])),
-        c.variants.length > 1 ? segmented(c.variants.map((v, i) => [String(i), v.label]), "0", (i) => { st.vi = +i; draw(); }, "Breakdown") : null),
-      sub, legend, chart, ft);
+      el("div", { class: "ev-card-head" }, el("h3", {}, c.title, " ", ftag),
+        !c.build && c.variants.length > 1 ? segmented(c.variants.map((v, i) => [String(i), v.label]), "0", (i) => { st.vi = +i; draw(); }, "Breakdown") : null),
+      dimControls(c, st, () => draw()), sub, legend, chart, ft);
     const draw = () => {
       const v = cur();
       const freq = meta(v.total.id).freq;
+      ftag.textContent = freqTag([v.total.id]).textContent;
       sub.textContent = v.subtitle;
       legend.replaceChildren(...v.bars.filter((b) => meta(b.id)).map((b) => el("span", { class: "ev-leg" }, el("span", { class: "ev-sw", style: `background:${color(b.slot)}` }), b.label)),
         el("span", { class: "ev-leg" }, el("span", { class: v.total.asLine ? "ev-sw ev-sw-line" : "ev-sw ev-sw-dot", style: `background:${C.css("--fg")}` }), v.total.label));
-      const yrs = rangeYears(c.maxYears);
+      const yrs = rangeYears(v.maxYears ?? c.maxYears);
       const bars = v.bars.filter((b) => meta(b.id)).map((b) => ({ label: b.label, color: color(b.slot), unit: "pp", data: cut(transform(meta(b.id), "level"), yrs) }));
       const total = { label: v.total.label, asLine: v.total.asLine, unit: "%", data: cut(transform(meta(v.total.id), "level"), yrs) };
       const lastBar = d3.max(bars.flatMap((b) => b.data.map((d) => +d[0])));
@@ -316,7 +405,7 @@
       foot(ft, [v.total.id, ...v.bars.map((b) => b.id)].filter(meta), st, draw, () => downloadCsv(`${c.title}_${v.label}`, [total, ...bars], freq));
     };
     S.charts.push(draw);
-    c.variants.forEach((v) => [v.total, ...v.bars].forEach((b) => S.cardOf.has(b.id) || S.cardOf.set(b.id, card.id)));
+    variants.forEach((v) => [v.total, ...v.bars].forEach((b) => S.cardOf.has(b.id) || S.cardOf.set(b.id, card.id)));
     return card;
   }
 

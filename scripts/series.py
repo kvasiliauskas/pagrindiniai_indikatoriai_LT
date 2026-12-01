@@ -252,28 +252,134 @@ def add_contrib_qq(c):
                         "difference between GDP growth and the sum of published contributions.")
 
 
+PERIODS = {"q": "q/q", "y": "y/y", "a": "calendar year", "c": "since 2019 Q4"}
+SECTOR_NAMES = {"T": "Whole economy", "O": "Open sector (agriculture and manufacturing)", "K": "Closed sector (rest of the economy)"}
+
+
+def add_decomp(c):
+    """GDP growth by industry and income, GDP deflator, consumption deflator, sector productivity and unit labour costs."""
+    import decomp
+    sources = []
+    res, lv, _ = decomp.compute(sources)
+    ref_gdp = "namq_10_gdp / namq_10_a10"
+
+    def put(prefix, key, period, title, unit, ref, notes):
+        d, freq = res[key]
+        for k, v in d.items():
+            c.add(f"{prefix}_{k}_{period}.LT", title=f"{title(k)} ({PERIODS[period]})", freq=freq, kind="growth",
+                  unit="%" if k.endswith("total") else unit, data=[(_date(t), x) for t, x in v.items()], source="Eurostat",
+                  ref=ref, notes=notes, concept=f"{prefix}_{k}_{period}")
+
+    prod = {"industry": "Industry (B-E)", "construction": "Construction (F)", "trade": "Trade, transport, hospitality (G-I)",
+            "business": "ICT, finance, real estate, business services (J-N)", "public": "Public administration, education, health (O-Q)",
+            "other": "Agriculture and other services (A, R-U)", "taxes": "Net taxes on products", "resid": "Chain-linking residual",
+            "comp": "Compensation of employees", "gos": "Operating surplus and mixed income", "taxes_inc": "Net taxes on production and imports"}
+    for p in "qya":
+        d, freq = res[("gdp_parts", p)]
+        for k, v in d.items():
+            pre, _, item = k.partition("_")
+            if pre in ("nom", "real"):
+                sid, title, unit = f"gdp_{pre}_growth_{p}.LT", f"{'Nominal' if pre == 'nom' else 'Real'} GDP growth", "%"
+            else:
+                kind = "prod" if pre in ("pn", "pr") else "inc"
+                name = prod["taxes_inc" if kind == "inc" and item == "taxes" else item]
+                sid = f"gdp_{kind}_{pre}_{item}_{p}.LT"
+                title, unit = f"{name} ({'real' if pre in ('pr', 'ir') else 'nominal'})", "pp"
+            c.add(sid, title=f"{title}, {PERIODS[p]}", freq=freq, kind="growth", unit=unit, data=[(_date(t), x) for t, x in v.items()],
+                  source="Eurostat", ref=ref_gdp, concept=sid.split(".")[0],
+                  notes="Contributions to GDP growth. Industries: real = nominal share of GDP in the base period x volume growth of "
+                        "value added; the chain-linking residual is what is left to real GDP growth. Incomes: real = each income "
+                        "deflated by the GDP deflator. Calendar years use annual sums of seasonally adjusted quarters.")
+
+    for p in "qya":
+        put("defl", ("deflator", p), p, lambda k: {
+            "total": "GDP deflator", "add_ulc": "Unit labour costs", "add_up": "Unit profits", "add_uts": "Unit taxes",
+            "add_resid": "Statistical discrepancy", "mult_ulc": "Unit labour costs", "mult_markup": "Markup",
+            "mult_tax": "Net indirect taxes"}[k], "pp", "namq_10_gdp / namq_10_pe",
+            "Additive: GDP deflator = ULC + unit profits + unit taxes, each per unit of real GDP; contributions are changes in "
+            "each unit item divided by the deflator in the base period. Unit labour costs = compensation of employees x "
+            "employment / employees (self-employed paid as employees); unit profits = operating surplus and mixed income less "
+            "that imputed self-employed labour income. Multiplicative: GDP deflator = ULC (per unit of real value added) x markup "
+            "(value-added deflator / ULC) x net indirect taxes (GDP deflator / value-added deflator); log contributions scaled "
+            "to the deflator change.")
+    for p in "qyac":
+        put("cdef", ("cdef", p), p, lambda k: {
+            "total": "Household consumption deflator", "bol_labour": "Unit labour", "bol_surplus": "Unit surplus",
+            "bol_taxes": "Unit net taxes", "bol_trade": "Import and export prices", "bol_other": "Other prices and weights",
+            "hask_labour": "Labour price (compensation per hour)", "hask_capital": "Capital price (surplus per unit of capital)",
+            "hask_productivity": "Productivity (TFP proxy, minus)", "hask_taxes": "Unit net taxes",
+            "hask_trade": "Terms of trade (relative prices)", "hask_other": "Other relative prices and residuals"}[k], "pp",
+            "namq_10_gdp / namq_10_a10_e / nama_10_nfa_st",
+            "As in Lithuania_Inflation_Decompositions: Bank of Lithuania equation (4) with base-period weights (income-side unit "
+            "costs scaled by GDP / consumption, plus import, export, government, investment and NPISH prices); Haskel-style: "
+            "labour price (compensation per hour), capital price (surplus per unit of net capital stock), productivity (TFP "
+            "proxy), unit taxes, relative prices against the GDP deflator. Capital stock: Eurostat net stock to 2019, then "
+            "perpetual inventory with the 2015-2019 average depreciation rate.")
+    for s in ["T", "O", "K"]:
+        for p in "qya":
+            put(f"ulcd_{s}", (f"ulc_{s}", p), p, lambda k: {
+                "pers_total": "Unit labour costs (per person)", "pers_wages": "Compensation per employee",
+                "pers_prod": "Productivity per person (minus)", "hours_total": "Unit labour costs (per hour)",
+                "hours_wages": "Compensation per hour", "hours_prod": "Productivity per hour (minus)",
+                "share_total": "Unit labour costs", "share_ls": "Labour share", "share_price": "Value-added prices"}[k], "pp",
+                "namq_10_a10 / namq_10_a10_e",
+                "ULC = compensation per employee / real value added per person employed (or per hour). Open sector = agriculture "
+                "(A) and manufacturing (C); closed sector = the rest of the economy (total less A and C). Labour share = "
+                "compensation x employment / employees / nominal value added. Log contributions scaled to the ULC change.")
+    lv_meta = {
+        "unit_p": ("GDP deflator", "EUR per EUR 100 of real GDP (2020 prices)"),
+        "unit_ulc": ("Unit labour costs", "EUR per EUR 100 of real GDP (2020 prices)"),
+        "unit_up": ("Unit profits", "EUR per EUR 100 of real GDP (2020 prices)"),
+        "unit_uts": ("Unit taxes", "EUR per EUR 100 of real GDP (2020 prices)"),
+        "unit_markup": ("Markup (value-added deflator / ULC)", "ratio x 100"),
+    }
+    for s, n in SECTOR_NAMES.items():
+        lv_meta.update({
+            f"prod_pers_{s}": (f"Real value added per person employed, {n}", "EUR thousand a year, 2020 prices"),
+            f"prod_hours_{s}": (f"Real value added per hour worked, {n}", "EUR per hour, 2020 prices"),
+            f"comp_pers_{s}": (f"Compensation per employee, {n}", "EUR a month"),
+            f"comp_hours_{s}": (f"Compensation per hour, {n}", "EUR per hour"),
+            f"ulc_pers_{s}": (f"Unit labour costs per person, {n}", "ratio x 100"),
+            f"ulc_hours_{s}": (f"Unit labour costs per hour, {n}", "ratio x 100"),
+            f"ls_{s}": (f"Adjusted labour share, {n}", "% of value added"),
+        })
+    views = ["level", "index:2019", "ma:4", "yoy", "yoy4"]
+    for k, (title, unit) in lv_meta.items():
+        c.add(f"{k}.LT", title=title, freq="Q", kind="level", unit=unit, data=[(_date(t), x) for t, x in lv[k].items()],
+              source="Eurostat", ref="namq_10_gdp / namq_10_a10 / namq_10_a10_e", concept=k, views=views,
+              notes="Seasonally and calendar adjusted national accounts. Open sector = agriculture (A) and manufacturing (C); "
+                    "closed sector = total less A and C.")
+    # household consumption deflator, for comparison with the HICP
+    rows, m = eurostat("namq_10_gdp", geo="LT", unit=["CP_MEUR", "CLV20_MEUR"], s_adj="SCA", na_item="P31_S14", sinceTimePeriod="1995-Q1")
+    cp = {r["time"]: r["value"] for r in rows if r["unit"] == "CP_MEUR"}
+    cv = {r["time"]: r["value"] for r in rows if r["unit"] == "CLV20_MEUR"}
+    c.add("cons_deflator.LT", title="Household consumption deflator", freq="Q", kind="level", unit="Index, 2020 = 100",
+          data=[(_date(t), cp[t] / cv[t] * 100) for t in cp if t in cv], source="Eurostat", ref="namq_10_gdp", url=m["url"],
+          concept="cons_deflator", views=["yoy", "pop", "level"])
+
+
+def add_contrib_annual(c):
+    items = {"B1GQ": "total", "P31_S14_S15": "hh", "P3_S13": "gov", "P51G": "inv", "P52_P53": "stocks", "P6": "x", "P7": "m"}
+    rows, meta = eurostat("nama_10_gdp", geo="LT", unit="CON_PPCH_PRE", na_item=list(items), sinceTimePeriod="1996")
+    by = {}
+    for r in rows:
+        by.setdefault(items[r["na_item"]], {})[_date(r["time"])] = r["value"]
+    parts = ["hh", "gov", "inv", "stocks", "x", "m"]
+    tot = by.get("total", {})
+    nx = {d: by["x"][d] + by["m"][d] for d in by.get("x", {}) if d in by.get("m", {})}
+    resid = {d: tot[d] - sum(by[p][d] for p in parts) for d in tot if all(d in by.get(p, {}) for p in parts)}
+    stocks = {d: by["stocks"][d] + resid.get(d, 0) for d in by.get("stocks", {})}
+    for key, data, title in [("total", tot, "GDP growth"), ("hh", by.get("hh", {}), "Households"),
+                             ("gov", by.get("gov", {}), "Government"), ("inv", by.get("inv", {}), "Fixed investment"),
+                             ("nx", nx, "Net exports"), ("stocks", stocks, "Inventories and residual")]:
+        c.add(f"gdp_contrib_a_{key}.LT", title=f"{title} (calendar year)", freq="A", kind="growth",
+              unit="%" if key == "total" else "pp", data=list(data.items()), source="Eurostat", ref="nama_10_gdp",
+              url=meta["url"], concept=f"gdp_contrib_a_{key}",
+              notes="Contributions to real GDP growth, calendar years, Eurostat annual accounts (CON_PPCH_PRE).")
+
+
 def add_computed(c, ds):
     """Datasets computed in build.py, carried over as series (already transformed: shown as computed)."""
-    g = ds["gdp_parts_q"]
-    names = {"industry": "Industry (B-E)", "construction": "Construction (F)", "trade": "Trade, transport, hospitality (G-I)",
-             "business": "ICT, finance, real estate, business services (J-N)", "public": "Public administration, education, health (O-Q)",
-             "other": "Agriculture and other services (A, R-U)", "taxes": "Net taxes on products", "resid": "Chain-linking residual"}
-    for pre, lab in [("pr", "real"), ("pn", "nominal")]:
-        for k, n in names.items():
-            if k == "resid" and pre == "pn":
-                continue
-            c.from_rows(f"gdp_prod_{pre}_{k}.LT", g, f"{pre}_{k}", f"{n} ({lab})", "Q", "growth", "pp", "Eurostat",
-                        "namq_10_a10 / namq_10_gdp", concept=f"gdp_prod_{pre}_{k}",
-                        notes="Contributions to annual GDP growth by industry. Real: share of GDP a year earlier x volume growth; "
-                              "the chain-linking residual is what is left to real GDP growth.")
-    inc = {"comp": "Compensation of employees", "gos": "Operating surplus and mixed income", "taxes": "Net taxes on production and imports"}
-    for pre, lab in [("ir", "real"), ("in", "nominal")]:
-        for k, n in inc.items():
-            c.from_rows(f"gdp_inc_{pre}_{k}.LT", g, f"{pre}_{k}", f"{n} ({lab})", "Q", "growth", "pp", "Eurostat", "namq_10_gdp",
-                        concept=f"gdp_inc_{pre}_{k}",
-                        notes="Contributions to annual GDP growth by income component; real = each component deflated by the GDP deflator.")
-    c.from_rows("gdp_real_yy.LT", g, "gdp_real_yy", "Real GDP growth, y/y", "Q", "growth", "%", "Eurostat", "namq_10_gdp")
-    c.from_rows("gdp_nom_yy.LT", g, "gdp_nom_yy", "Nominal GDP growth, y/y", "Q", "growth", "%", "Eurostat", "namq_10_gdp")
     q = ds["gdp_q"]
     c.from_rows("productivity_yy.LT", q, "productivity_yy", "Labour productivity (real GDP per person employed)", "Q",
                 "growth", "% change, y/y", "Eurostat", "namq_10_lp_ulc")
@@ -413,7 +519,9 @@ def build(out_dir, datasets):
     add_osp(c)
     add_derived(c)
     add_contrib_qq(c)
+    add_contrib_annual(c)
     add_computed(c, datasets)
+    add_decomp(c)
     # views that make sense for series that are not seasonally adjusted
     for sid, views in VIEW_FIX.items():
         if sid in c.series:

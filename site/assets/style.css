@@ -41,6 +41,7 @@ a { color: var(--accent); }
 .ev-card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px 12px; min-width: 0; transition: box-shadow .3s; }
 .ev-card.ev-flash { box-shadow: 0 0 0 2px var(--accent); }
 .ev-wide { grid-column: 1 / -1; }
+.ev-dims { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 6px 0 2px; }
 .ev-card h3 { font-size: 16px; font-weight: 600; margin: 0; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
 .ev-card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px 12px; flex-wrap: wrap; margin-bottom: 2px; }
 .ev-freq { font-size: 11px; font-weight: 500; color: var(--fg-muted); border: 1px solid var(--line); border-radius: 999px; padding: 0 7px; }
