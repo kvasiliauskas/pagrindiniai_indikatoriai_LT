@@ -1,13 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-01",
-   "title": "HICP flash estimate (euro area countries)",
-   "section": "inflation",
-   "source": "Eurostat",
-   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
-  },
-  {
    "date": "2026-12-02",
    "title": "Unemployment (EU countries)",
    "section": "labour",

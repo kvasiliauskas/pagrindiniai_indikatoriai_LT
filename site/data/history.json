@@ -8,220 +8,220 @@
 "since": null
 },
 "cdef_bol_labour_c.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_bol_labour_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_bol_labour_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_bol_other_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "cdef_bol_other_c.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_bol_other_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_bol_other_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_bol_surplus_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "cdef_bol_surplus_c.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_bol_surplus_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_bol_surplus_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_bol_taxes_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "cdef_bol_taxes_c.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_bol_taxes_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_bol_taxes_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_bol_trade_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "cdef_bol_trade_c.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_bol_trade_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_bol_trade_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_capital_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "cdef_hask_capital_c.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_capital_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_capital_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_labour_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "cdef_hask_labour_c.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_labour_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_labour_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_other_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "cdef_hask_other_c.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_other_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_other_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_productivity_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "cdef_hask_productivity_c.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_productivity_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_productivity_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_taxes_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "cdef_hask_taxes_c.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_taxes_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_taxes_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_trade_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "cdef_hask_trade_c.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_trade_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_hask_trade_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_total_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "cdef_total_c.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_total_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cdef_total_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "comp_hours_K.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "comp_hours_O.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "comp_hours_T.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "comp_pers_K.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "comp_pers_O.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "comp_pers_T.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cons_deflator.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "construction.LT": {
 "last": "2026-07-01",
@@ -240,16 +240,16 @@
 "since": null
 },
 "consumption_real.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cpe_real_yy.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "cpe_yy.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "current_account_4q.LT": {
 "last": "2026-04-01",
@@ -280,96 +280,96 @@
 "since": null
 },
 "defl_add_resid_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "defl_add_resid_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "defl_add_ulc_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "defl_add_ulc_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "defl_add_ulc_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "defl_add_up_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "defl_add_up_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "defl_add_up_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "defl_add_uts_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "defl_add_uts_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "defl_add_uts_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "defl_mult_markup_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "defl_mult_markup_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "defl_mult_markup_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "defl_mult_tax_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "defl_mult_tax_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "defl_mult_tax_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "defl_mult_ulc_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "defl_mult_ulc_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "defl_mult_ulc_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "defl_total_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "defl_total_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "defl_total_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "emp_rate.EA21": {
 "last": "2026-04-01",
@@ -412,8 +412,8 @@
 "since": null
 },
 "exports_real.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_contrib_a_gov.LT": {
 "last": "2025-01-01",
@@ -440,48 +440,48 @@
 "since": null
 },
 "gdp_contrib_qq_gov.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_contrib_qq_hh.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_contrib_qq_inv.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_contrib_qq_nx.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_contrib_qq_stocks.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_contrib_qq_total.LT": {
 "last": "2026-07-01",
 "since": null
 },
 "gdp_contrib_yy_gov.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_contrib_yy_hh.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_contrib_yy_inv.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_contrib_yy_nx.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_contrib_yy_stocks.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_contrib_yy_total.LT": {
 "last": "2026-07-01",
@@ -504,12 +504,12 @@
 "since": null
 },
 "gdp_inc_in_comp_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_inc_in_comp_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_inc_in_gos.LT": {
 "last": "2026-04-01",
@@ -520,12 +520,12 @@
 "since": null
 },
 "gdp_inc_in_gos_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_inc_in_gos_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_inc_in_taxes.LT": {
 "last": "2026-04-01",
@@ -536,12 +536,12 @@
 "since": null
 },
 "gdp_inc_in_taxes_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_inc_in_taxes_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_inc_ir_comp.LT": {
 "last": "2026-04-01",
@@ -552,12 +552,12 @@
 "since": null
 },
 "gdp_inc_ir_comp_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_inc_ir_comp_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_inc_ir_gos.LT": {
 "last": "2026-04-01",
@@ -568,12 +568,12 @@
 "since": null
 },
 "gdp_inc_ir_gos_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_inc_ir_gos_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_inc_ir_taxes.LT": {
 "last": "2026-04-01",
@@ -584,24 +584,24 @@
 "since": null
 },
 "gdp_inc_ir_taxes_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_inc_ir_taxes_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_nom_growth_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "gdp_nom_growth_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_nom_growth_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_nom_yy.LT": {
 "last": "2026-07-01",
@@ -620,12 +620,12 @@
 "since": null
 },
 "gdp_prod_pn_business_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pn_business_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pn_construction.LT": {
 "last": "2026-04-01",
@@ -636,12 +636,12 @@
 "since": null
 },
 "gdp_prod_pn_construction_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pn_construction_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pn_industry.LT": {
 "last": "2026-04-01",
@@ -652,12 +652,12 @@
 "since": null
 },
 "gdp_prod_pn_industry_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pn_industry_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pn_other.LT": {
 "last": "2026-04-01",
@@ -668,12 +668,12 @@
 "since": null
 },
 "gdp_prod_pn_other_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pn_other_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pn_public.LT": {
 "last": "2026-04-01",
@@ -684,12 +684,12 @@
 "since": null
 },
 "gdp_prod_pn_public_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pn_public_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pn_taxes.LT": {
 "last": "2026-04-01",
@@ -700,12 +700,12 @@
 "since": null
 },
 "gdp_prod_pn_taxes_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pn_taxes_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pn_trade.LT": {
 "last": "2026-04-01",
@@ -716,12 +716,12 @@
 "since": null
 },
 "gdp_prod_pn_trade_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pn_trade_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pr_business.LT": {
 "last": "2026-04-01",
@@ -732,12 +732,12 @@
 "since": null
 },
 "gdp_prod_pr_business_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pr_business_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pr_construction.LT": {
 "last": "2026-04-01",
@@ -748,12 +748,12 @@
 "since": null
 },
 "gdp_prod_pr_construction_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pr_construction_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pr_industry.LT": {
 "last": "2026-04-01",
@@ -764,12 +764,12 @@
 "since": null
 },
 "gdp_prod_pr_industry_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pr_industry_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pr_other.LT": {
 "last": "2026-04-01",
@@ -780,12 +780,12 @@
 "since": null
 },
 "gdp_prod_pr_other_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pr_other_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pr_public.LT": {
 "last": "2026-04-01",
@@ -796,12 +796,12 @@
 "since": null
 },
 "gdp_prod_pr_public_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pr_public_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pr_resid.LT": {
 "last": "2026-04-01",
@@ -812,12 +812,12 @@
 "since": null
 },
 "gdp_prod_pr_resid_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pr_resid_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pr_taxes.LT": {
 "last": "2026-04-01",
@@ -828,12 +828,12 @@
 "since": null
 },
 "gdp_prod_pr_taxes_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pr_taxes_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pr_trade.LT": {
 "last": "2026-04-01",
@@ -844,12 +844,12 @@
 "since": null
 },
 "gdp_prod_pr_trade_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_prod_pr_trade_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_real.EA21": {
 "last": "2026-07-01",
@@ -872,12 +872,12 @@
 "since": null
 },
 "gdp_real_growth_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_real_growth_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "gdp_real_yy.LT": {
 "last": "2026-07-01",
@@ -936,8 +936,8 @@
 "since": null
 },
 "government_real.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "hicp.EA21": {
 "last": "2026-11-01",
@@ -1004,8 +1004,8 @@
 "since": null
 },
 "imports_real.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "industrial_production.EA21": {
 "last": "2026-09-01",
@@ -1020,8 +1020,8 @@
 "since": null
 },
 "investment_real.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "jvr.EA21": {
 "last": "2026-07-01",
@@ -1048,48 +1048,48 @@
 "since": null
 },
 "ls_K.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ls_O.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ls_T.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "prod_hours_K.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "prod_hours_O.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "prod_hours_T.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "prod_pers_K.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "prod_pers_O.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "prod_pers_T.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "productivity_yy.LT": {
 "last": "2026-07-01",
 "since": null
 },
 "real_wages.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "retail_confidence.LT": {
 "last": "2026-11-01",
@@ -1124,352 +1124,352 @@
 "since": null
 },
 "ulc_hours_K.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulc_hours_O.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulc_hours_T.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulc_pers_K.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulc_pers_O.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulc_pers_T.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_hours_prod_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_K_hours_prod_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_hours_prod_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_hours_total_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_K_hours_total_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_hours_total_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_hours_wages_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_K_hours_wages_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_hours_wages_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_pers_prod_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_K_pers_prod_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_pers_prod_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_pers_total_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_K_pers_total_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_pers_total_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_pers_wages_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_K_pers_wages_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_pers_wages_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_share_ls_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_K_share_ls_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_share_ls_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_share_price_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_K_share_price_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_share_price_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_share_total_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_K_share_total_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_K_share_total_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_hours_prod_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_O_hours_prod_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_hours_prod_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_hours_total_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_O_hours_total_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_hours_total_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_hours_wages_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_O_hours_wages_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_hours_wages_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_pers_prod_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_O_pers_prod_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_pers_prod_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_pers_total_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_O_pers_total_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_pers_total_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_pers_wages_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_O_pers_wages_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_pers_wages_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_share_ls_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_O_share_ls_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_share_ls_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_share_price_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_O_share_price_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_share_price_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_share_total_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_O_share_total_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_O_share_total_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_hours_prod_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_T_hours_prod_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_hours_prod_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_hours_total_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_T_hours_total_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_hours_total_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_hours_wages_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_T_hours_wages_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_hours_wages_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_pers_prod_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_T_pers_prod_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_pers_prod_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_pers_total_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_T_pers_total_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_pers_total_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_pers_wages_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_T_pers_wages_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_pers_wages_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_share_ls_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_T_share_ls_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_share_ls_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_share_price_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_T_share_price_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_share_price_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_share_total_a.LT": {
 "last": "2025-01-01",
 "since": null
 },
 "ulcd_T_share_total_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "ulcd_T_share_total_y.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "unemp_rate.EA21": {
 "last": "2026-09-01",
@@ -1496,24 +1496,24 @@
 "since": null
 },
 "unit_markup.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "unit_p.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "unit_ulc.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "unit_up.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "unit_uts.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "vacancies.LT": {
 "last": "2026-04-01",
@@ -1528,8 +1528,8 @@
 "since": null
 },
 "wages.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-02"
 },
 "wages_m.LT": {
 "last": "2026-09-01",
