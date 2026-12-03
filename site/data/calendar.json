@@ -1,13 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-02",
-   "title": "Unemployment (EU countries)",
-   "section": "labour",
-   "source": "Eurostat",
-   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
-  },
-  {
    "date": "2026-12-04",
    "title": "Retail trade volume (EU countries)",
    "section": "activity",

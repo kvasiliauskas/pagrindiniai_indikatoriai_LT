@@ -1100,8 +1100,8 @@
 "since": null
 },
 "retail_trade.LT": {
-"last": "2026-09-01",
-"since": null
+"last": "2026-10-01",
+"since": "2026-12-03"
 },
 "sector_construction.LT": {
 "last": "2026-09-01",
@@ -1472,20 +1472,20 @@
 "since": "2026-12-02"
 },
 "unemp_rate.EA21": {
-"last": "2026-09-01",
-"since": null
+"last": "2026-10-01",
+"since": "2026-12-03"
 },
 "unemp_rate.EE": {
-"last": "2026-09-01",
-"since": null
+"last": "2026-10-01",
+"since": "2026-12-03"
 },
 "unemp_rate.LT": {
-"last": "2026-09-01",
-"since": null
+"last": "2026-10-01",
+"since": "2026-12-03"
 },
 "unemp_rate.LV": {
-"last": "2026-09-01",
-"since": null
+"last": "2026-10-01",
+"since": "2026-12-03"
 },
 "unemp_rate_q.LT": {
 "last": "2026-04-01",
@@ -1544,11 +1544,11 @@
 "since": null
 },
 "youth_unemp_rate.EA21": {
-"last": "2026-09-01",
-"since": null
+"last": "2026-10-01",
+"since": "2026-12-03"
 },
 "youth_unemp_rate.LT": {
-"last": "2026-09-01",
-"since": null
+"last": "2026-10-01",
+"since": "2026-12-03"
 }
 }
