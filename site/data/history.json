@@ -864,8 +864,8 @@
 "since": null
 },
 "gdp_real.LV": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-04"
 },
 "gdp_real_growth_a.LT": {
 "last": "2025-01-01",
@@ -1012,8 +1012,8 @@
 "since": null
 },
 "industrial_production.LT": {
-"last": "2026-09-01",
-"since": null
+"last": "2026-10-01",
+"since": "2026-12-04"
 },
 "industry_confidence.LT": {
 "last": "2026-11-01",
