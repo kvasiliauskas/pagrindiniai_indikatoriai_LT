@@ -1,13 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-04",
-   "title": "Retail trade volume (EU countries)",
-   "section": "activity",
-   "source": "Eurostat",
-   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
-  },
-  {
    "date": "2026-12-07",
    "title": "GDP and components (EU countries)",
    "section": "growth",
@@ -109,6 +102,20 @@
    "date": "2027-01-14",
    "title": "Industrial production (EU countries)",
    "section": "activity",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2027-01-19",
+   "title": "GDP and components (EU countries)",
+   "section": "growth",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2027-01-19",
+   "title": "HICP inflation (EU countries)",
+   "section": "inflation",
    "source": "Eurostat",
    "url": "https://ec.europa.eu/eurostat/news/release-calendar"
   }

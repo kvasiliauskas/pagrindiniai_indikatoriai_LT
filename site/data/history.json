@@ -1096,8 +1096,8 @@
 "since": null
 },
 "retail_trade.EA21": {
-"last": "2026-09-01",
-"since": null
+"last": "2026-10-01",
+"since": "2026-12-05"
 },
 "retail_trade.LT": {
 "last": "2026-10-01",
