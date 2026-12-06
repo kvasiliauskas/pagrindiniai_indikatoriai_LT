@@ -118,6 +118,13 @@
    "section": "inflation",
    "source": "Eurostat",
    "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2027-01-20",
+   "title": "Construction output (EU countries)",
+   "section": "activity",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
   }
  ],
  "errors": []
