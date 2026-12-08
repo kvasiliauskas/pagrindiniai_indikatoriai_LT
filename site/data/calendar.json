@@ -1,20 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-07",
-   "title": "GDP and components (EU countries)",
-   "section": "growth",
-   "source": "Eurostat",
-   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Services production (EU countries)",
-   "section": "activity",
-   "source": "Eurostat",
-   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
-  },
-  {
    "date": "2026-12-08",
    "title": "Labour productivity (EU countries)",
    "section": "growth",
@@ -123,6 +109,20 @@
    "date": "2027-01-20",
    "title": "Construction output (EU countries)",
    "section": "activity",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2027-01-22",
+   "title": "Quarterly government debt (EU countries)",
+   "section": "fiscal",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2027-01-22",
+   "title": "Quarterly government finance (EU countries)",
+   "section": "fiscal",
    "source": "Eurostat",
    "url": "https://ec.europa.eu/eurostat/news/release-calendar"
   }
