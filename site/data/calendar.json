@@ -1,13 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-08",
-   "title": "Labour productivity (EU countries)",
-   "section": "growth",
-   "source": "Eurostat",
-   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
-  },
-  {
    "date": "2026-12-11",
    "title": "Labour force survey (EU countries)",
    "section": "labour",
