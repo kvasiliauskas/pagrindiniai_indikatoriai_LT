@@ -1,7 +1,7 @@
 {
 "act_rate.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-11"
 },
 "cdef_bol_labour_a.LT": {
 "last": "2025-01-01",
@@ -372,20 +372,20 @@
 "since": "2026-12-02"
 },
 "emp_rate.EA21": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-11"
 },
 "emp_rate.EE": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-11"
 },
 "emp_rate.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-11"
 },
 "emp_rate.LV": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-11"
 },
 "employment.EA21": {
 "last": "2026-07-01",
@@ -1488,12 +1488,12 @@
 "since": "2026-12-03"
 },
 "unemp_rate_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-11"
 },
 "unemployed_q.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-11"
 },
 "unit_markup.LT": {
 "last": "2026-07-01",
