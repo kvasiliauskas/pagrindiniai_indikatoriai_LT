@@ -1008,8 +1008,8 @@
 "since": "2026-12-02"
 },
 "industrial_production.EA21": {
-"last": "2026-09-01",
-"since": null
+"last": "2026-10-01",
+"since": "2026-12-16"
 },
 "industrial_production.LT": {
 "last": "2026-10-01",
@@ -1104,8 +1104,8 @@
 "since": "2026-12-03"
 },
 "sector_construction.LT": {
-"last": "2026-09-01",
-"since": null
+"last": "2026-10-01",
+"since": "2026-12-16"
 },
 "sector_manufacturing.LT": {
 "last": "2026-10-01",
@@ -1532,16 +1532,16 @@
 "since": "2026-12-02"
 },
 "wages_m.LT": {
-"last": "2026-09-01",
-"since": null
+"last": "2026-10-01",
+"since": "2026-12-16"
 },
 "wages_m_private.LT": {
-"last": "2026-09-01",
-"since": null
+"last": "2026-10-01",
+"since": "2026-12-16"
 },
 "wages_m_public.LT": {
-"last": "2026-09-01",
-"since": null
+"last": "2026-10-01",
+"since": "2026-12-16"
 },
 "youth_unemp_rate.EA21": {
 "last": "2026-10-01",
