@@ -1,13 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-16",
-   "title": "Job vacancies (EU countries)",
-   "section": "labour",
-   "source": "Eurostat",
-   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
-  },
-  {
    "date": "2026-12-17",
    "title": "HICP inflation (EU countries)",
    "section": "inflation",

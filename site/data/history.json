@@ -1028,16 +1028,16 @@
 "since": null
 },
 "jvr.EE": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-17"
 },
 "jvr.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-17"
 },
 "jvr.LV": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-17"
 },
 "lci.EA21": {
 "last": "2026-07-01",
@@ -1516,16 +1516,16 @@
 "since": "2026-12-02"
 },
 "vacancies.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-17"
 },
 "vacancies_m.LT": {
 "last": "2026-10-01",
 "since": null
 },
 "vu_ratio.LT": {
-"last": "2026-04-01",
-"since": null
+"last": "2026-07-01",
+"since": "2026-12-17"
 },
 "wages.LT": {
 "last": "2026-07-01",
