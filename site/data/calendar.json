@@ -1,34 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-17",
-   "title": "HICP inflation (EU countries)",
-   "section": "inflation",
-   "source": "Eurostat",
-   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Labour cost index (EU countries)",
-   "section": "wages",
-   "source": "Eurostat",
-   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Construction output (EU countries)",
-   "section": "activity",
-   "source": "Eurostat",
-   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Job vacancies (EU countries)",
-   "section": "labour",
-   "source": "Eurostat",
-   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
-  },
-  {
    "date": "2027-01-06",
    "title": "HICP flash estimate (euro area countries)",
    "section": "inflation",
@@ -95,6 +67,20 @@
    "date": "2027-01-22",
    "title": "Quarterly government finance (EU countries)",
    "section": "fiscal",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2027-02-01",
+   "title": "Unemployment (EU countries)",
+   "section": "labour",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+  },
+  {
+   "date": "2027-02-02",
+   "title": "HICP flash estimate (euro area countries)",
+   "section": "inflation",
    "source": "Eurostat",
    "url": "https://ec.europa.eu/eurostat/news/release-calendar"
   }
