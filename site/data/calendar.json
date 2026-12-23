@@ -58,14 +58,7 @@
   },
   {
    "date": "2027-01-22",
-   "title": "Quarterly government debt (EU countries)",
-   "section": "fiscal",
-   "source": "Eurostat",
-   "url": "https://ec.europa.eu/eurostat/news/release-calendar"
-  },
-  {
-   "date": "2027-01-22",
-   "title": "Quarterly government finance (EU countries)",
+   "title": "Government deficit and debt (EU countries)",
    "section": "fiscal",
    "source": "Eurostat",
    "url": "https://ec.europa.eu/eurostat/news/release-calendar"
