@@ -1108,16 +1108,16 @@
 "since": "2026-12-16"
 },
 "sector_manufacturing.LT": {
-"last": "2026-10-01",
-"since": null
+"last": "2026-11-01",
+"since": "2026-12-30"
 },
 "sector_services.LT": {
-"last": "2026-09-01",
-"since": null
+"last": "2026-10-01",
+"since": "2026-12-30"
 },
 "sector_trade.LT": {
-"last": "2026-09-01",
-"since": null
+"last": "2026-10-01",
+"since": "2026-12-30"
 },
 "services_confidence.LT": {
 "last": "2026-11-01",
